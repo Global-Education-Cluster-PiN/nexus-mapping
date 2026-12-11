@@ -1,0 +1,1961 @@
+{
+ "updated": "2026-12-11",
+ "countries": [
+  {
+   "c": "Afghanistan",
+   "st": "Activated cluster - transition discussions halted",
+   "stc": "halt",
+   "leg": true,
+   "legn": "Education STWG",
+   "gpeca": "UNESCO",
+   "ecw": true,
+   "gpe": false,
+   "gpet": "AESSP 2026-2027",
+   "gpem": "N/A",
+   "rewg": false,
+   "na": "2017 JENA",
+   "esa": "2018",
+   "cs": "2025-2026",
+   "aa": "Yes, 2025 (2026 in preparation)",
+   "aaY": true,
+   "nesp": "2017-2021",
+   "tep": "Afghanistan Education Sector Transitional Framework https://educationcluster.box.com/s/ydelgx6bxqufpx9bclmsntrtba5vggcg",
+   "ar": "",
+   "mtr": "Starting the AESSP review",
+   "cm": "The AESSP is going to be extended with some revisions. WB will step down from co leading the Ed STWG end of June and ADB will take over and UNESCO will step down at least 6 months from July 2025 and make way for another UN agency",
+   "r_cs": [
+    2025,
+    2026
+   ],
+   "r_nesp": [
+    2017,
+    2021
+   ],
+   "r_gpe": null,
+   "docs": [
+    {
+     "g": "needs",
+     "t": "Joint Education Needs Assessment",
+     "u": "https://educationcluster.box.com/s/pp54e4wie7y5ow6wf4y3suqs7uktr4mf",
+     "n": "2017 JENA"
+    },
+    {
+     "g": "needs",
+     "t": "Education Sector Analysis",
+     "u": "https://www.globalpartnership.org/content/afghanistan-education-sector-analysis-2018",
+     "n": "2018"
+    },
+    {
+     "g": "hum",
+     "t": "Education Cluster Strategy",
+     "u": "https://educationcluster.box.com/s/js5y5xtjrnfgvkabp8zgu0ery1n8o1bl",
+     "n": "2025-2026"
+    },
+    {
+     "g": "hum",
+     "t": "HNRP (1)",
+     "u": "https://educationcluster.box.com/s/mgywv4r7mmatmf203cbptez1yluimab7",
+     "n": ""
+    },
+    {
+     "g": "hum",
+     "t": "HNRP (2)",
+     "u": "https://educationcluster.box.com/s/a8pwweo65wukqktsyq0jey1r67qqecyg",
+     "n": ""
+    },
+    {
+     "g": "hum",
+     "t": "HNRP (3)",
+     "u": "https://educationcluster.box.com/s/9xdiudjc4n9so2iizqz6gb2028xolah9",
+     "n": ""
+    },
+    {
+     "g": "hum",
+     "t": "Anticipatory action / preparedness plan",
+     "u": "https://educationcluster.box.com/s/9xdiudjc4n9so2iizqz6gb2028xolah9",
+     "n": "Yes, 2025 (2026 in preparation)"
+    },
+    {
+     "g": "dev",
+     "t": "National Education Sector Plan",
+     "u": "https://educationcluster.box.com/s/z4agdocni37fwlxhitjlpfvimj9nv0nd",
+     "n": "2017-2021"
+    },
+    {
+     "g": "dev",
+     "t": "Transitional Education Plan (1)",
+     "u": "https://reliefweb.int/report/afghanistan/afghanistan-education-sector-transitional-framework-february-2022",
+     "n": ""
+    },
+    {
+     "g": "dev",
+     "t": "Transitional Education Plan (2)",
+     "u": "https://educationcluster.box.com/s/ydelgx6bxqufpx9bclmsntrtba5vggcg",
+     "n": ""
+    }
+   ],
+   "ops": [
+    {
+     "k": "nesp0",
+     "t": "Mapped NESP has ended or is not available. Check the status of the next plan or a Transitional Education Plan."
+    }
+   ]
+  },
+  {
+   "c": "Bangladesh",
+   "st": "Activated sector (different architecture but de-facto cluster)",
+   "stc": "sec",
+   "leg": true,
+   "legn": "",
+   "gpeca": "FCDO",
+   "ecw": true,
+   "gpe": true,
+   "gpet": "February 2025-January 2029",
+   "gpem": "Oct 2027",
+   "rewg": false,
+   "na": "2025 JENA",
+   "esa": "2020\n\nA new round of ESA led by UNICEF with GPE SCG funding is ongoing. To be completed by August 2025.",
+   "cs": "2022-2025 Strategy.  New strategy unde finalization",
+   "aa": "Yes (IRC/EduSector)",
+   "aaY": true,
+   "nesp": "2020-2025\n\nPrimary Education Developmetn Plan 5 will be launched in July 2026.",
+   "tep": "N/A",
+   "ar": "",
+   "mtr": "",
+   "cm": "Appraisal document of the Bangladesh NESP done in 2020: https://www.globalpartnership.org/content/appraisal-bangladeshs-education-sector-plan-202021-202425",
+   "r_cs": [
+    2022,
+    2025
+   ],
+   "r_nesp": [
+    2020,
+    2025
+   ],
+   "r_gpe": [
+    2025,
+    2029
+   ],
+   "docs": [
+    {
+     "g": "needs",
+     "t": "Joint Education Needs Assessment",
+     "u": "https://educationcluster.app.box.com/file/2128285629362?s=onylvhu2rlzeudq083l1b1uiienmsge9",
+     "n": "2025 JENA"
+    },
+    {
+     "g": "needs",
+     "t": "Education Sector Analysis",
+     "u": "https://www.globalpartnership.org/content/education-sector-analysis-bangladesh-2020",
+     "n": ""
+    },
+    {
+     "g": "hum",
+     "t": "Education Cluster Strategy",
+     "u": "https://educationcluster.box.com/s/qpqyf79zkwt1zfov6tqmed0oxq12oyiw",
+     "n": "2022-2025 Strategy.  New strategy unde finalization"
+    },
+    {
+     "g": "hum",
+     "t": "HNRP",
+     "u": "https://educationcluster.box.com/s/onylvhu2rlzeudq083l1b1uiienmsge9",
+     "n": ""
+    },
+    {
+     "g": "hum",
+     "t": "Anticipatory action / preparedness plan",
+     "u": "https://educationcluster.app.box.com/file/2126730374161?s=kjdzioer4wzq441jrfzk2a3ia0w4ony3",
+     "n": "Yes (IRC/EduSector)"
+    },
+    {
+     "g": "dev",
+     "t": "National Education Sector Plan",
+     "u": "https://educationcluster.box.com/s/dhh5ys5ja5z0uasyan5sjlktwhzke8xn",
+     "n": ""
+    },
+    {
+     "g": "dev",
+     "t": "GPE partnership compact",
+     "u": "https://www.globalpartnership.org/library/bangladesh-partnership-compact-2025",
+     "n": "February 2025-January 2029"
+    }
+   ],
+   "ops": [
+    {
+     "k": "nesp0",
+     "t": "Mapped NESP has ended or is not available. Check the status of the next plan or a Transitional Education Plan."
+    },
+    {
+     "k": "cs",
+     "t": "Mapped cluster strategy has ended. A strategy update is an entry point to align with sector plan priorities."
+    },
+    {
+     "k": "gpe",
+     "t": "GPE compact update meeting expected Oct 2027. Prepare EiE inputs with the LEG."
+    }
+   ]
+  },
+  {
+   "c": "Burkina Faso",
+   "st": "Activated cluster",
+   "stc": "act",
+   "leg": true,
+   "legn": "The Education Sector Representative Group (ESRG) functions as the equivalent of the Local Education Group (LEG) for Myanmar???.",
+   "gpeca": "UNICEF",
+   "ecw": false,
+   "gpe": true,
+   "gpet": "2025-June 2029",
+   "gpem": "Jan 2027",
+   "rewg": false,
+   "na": "JENA (EiE-CP) done in 2022  - waiting for MoE approval for 2025 JENA (EN and FR versions available)",
+   "esa": "N/A",
+   "cs": "2023-2024 plan for a light revision in Q4 2025",
+   "aa": "In preparation with GEC support (2026)",
+   "aaY": true,
+   "nesp": "2017-2030",
+   "tep": "N/A",
+   "ar": "",
+   "mtr": "",
+   "cm": "",
+   "r_cs": [
+    2023,
+    2024
+   ],
+   "r_nesp": [
+    2017,
+    2030
+   ],
+   "r_gpe": [
+    2025,
+    2029
+   ],
+   "docs": [
+    {
+     "g": "needs",
+     "t": "Joint Education Needs Assessment",
+     "u": "https://educationcluster.box.com/s/op5tqffoxbpk0gbd1di260y95axknb7z",
+     "n": ""
+    },
+    {
+     "g": "needs",
+     "t": "Other system reports",
+     "u": "https://open.unicef.org/sites/transparency/files/2020-06/Burkina-Faso-TP4-2018.pdf",
+     "n": ""
+    },
+    {
+     "g": "hum",
+     "t": "Education Cluster Strategy",
+     "u": "https://educationcluster.box.com/s/3xir45fey739civplne6gotnfsdwn23c",
+     "n": "2023-2024 plan for a light revision in Q4 2025"
+    },
+    {
+     "g": "hum",
+     "t": "HNRP",
+     "u": "https://educationcluster.box.com/s/jhp6gr9skxkeuuboxhhnmham9ttcuebs",
+     "n": ""
+    },
+    {
+     "g": "dev",
+     "t": "National Education Sector Plan",
+     "u": "https://educationcluster.box.com/s/xcfrqk0um97c2zktcma11ohtxgzkacbl",
+     "n": "2017-2030"
+    },
+    {
+     "g": "dev",
+     "t": "GPE partnership compact",
+     "u": "https://www.globalpartnership.org/fr/content/pacte-de-partenariat-burkina-faso-2023",
+     "n": "2025-June 2029"
+    }
+   ],
+   "ops": [
+    {
+     "k": "cs",
+     "t": "Mapped cluster strategy has ended. A strategy update is an entry point to align with sector plan priorities."
+    },
+    {
+     "k": "gpe",
+     "t": "GPE compact update meeting expected Jan 2027. Prepare EiE inputs with the LEG."
+    }
+   ]
+  },
+  {
+   "c": "Cameroon",
+   "st": "Activated cluster - transition planned",
+   "stc": "plan",
+   "leg": true,
+   "legn": "LEG",
+   "gpeca": "Plan International & Unicef",
+   "ecw": false,
+   "gpe": true,
+   "gpet": "2026-2029",
+   "gpem": "N/A",
+   "rewg": true,
+   "na": "2023 JENA done",
+   "esa": "Latest analysis in 2019 and updated in 2022.",
+   "cs": "2023-2025",
+   "aa": "Yes (Education Cluster, 2025)",
+   "aaY": true,
+   "nesp": "2023-2030",
+   "tep": "NA",
+   "ar": "Ongoing (July 2025)",
+   "mtr": "2027",
+   "cm": "REWG at camp level/local level only",
+   "r_cs": [
+    2023,
+    2025
+   ],
+   "r_nesp": [
+    2023,
+    2030
+   ],
+   "r_gpe": [
+    2026,
+    2029
+   ],
+   "docs": [
+    {
+     "g": "needs",
+     "t": "Joint Education Needs Assessment",
+     "u": "https://educationcluster.box.com/s/uqhuxhuidobulxy04bgm2gs9st1aayun",
+     "n": "2023 JENA done"
+    },
+    {
+     "g": "hum",
+     "t": "Education Cluster Strategy",
+     "u": "https://educationcluster.box.com/s/49ye394xtjaumfomts5zxnc1lx1ttn06",
+     "n": "2023-2025"
+    },
+    {
+     "g": "hum",
+     "t": "HNRP",
+     "u": "https://educationcluster.box.com/s/9i9bpjmwnu1qx2rnlek7iel3l5st9v7r",
+     "n": ""
+    },
+    {
+     "g": "hum",
+     "t": "Anticipatory action / preparedness plan",
+     "u": "https://educationcluster.box.com/s/wrvjeg4r3be8tayabw0qhv4uxuyqghlc",
+     "n": "Yes (Education Cluster, 2025)"
+    },
+    {
+     "g": "dev",
+     "t": "National Education Sector Plan",
+     "u": "https://www.globalpartnership.org/node/document/download?file=document/file/2024-11-education-training-sector-2023-2030-strategy-cameroon.pdf",
+     "n": "2023-2030"
+    },
+    {
+     "g": "dev",
+     "t": "GPE partnership compact",
+     "u": "https://www.globalpartnership.org/fr/content/pacte-de-partenariat-cameroun-2024",
+     "n": "2026-2029"
+    }
+   ],
+   "ops": [
+    {
+     "k": "cs",
+     "t": "Mapped cluster strategy has ended. A strategy update is an entry point to align with sector plan priorities."
+    }
+   ]
+  },
+  {
+   "c": "CAR",
+   "st": "Activated cluster",
+   "stc": "act",
+   "leg": false,
+   "legn": "",
+   "gpeca": "UNICEF",
+   "ecw": false,
+   "gpe": true,
+   "gpet": "2023-2027",
+   "gpem": "N/A",
+   "rewg": false,
+   "na": "2023 JENA done - ongoing JENA (2025)",
+   "esa": "N/A",
+   "cs": "2023-2025, plan for a light revision in update in Q4 of 2025",
+   "aa": "N/A",
+   "aaY": false,
+   "nesp": "2020-2029",
+   "tep": "Programme-appui-plan-transition-education-rca-rapport_2018-2020",
+   "ar": "",
+   "mtr": "",
+   "cm": "",
+   "r_cs": [
+    2023,
+    2025
+   ],
+   "r_nesp": [
+    2020,
+    2029
+   ],
+   "r_gpe": [
+    2023,
+    2027
+   ],
+   "docs": [
+    {
+     "g": "needs",
+     "t": "Joint Education Needs Assessment",
+     "u": "https://educationcluster.box.com/s/goo0ms5po5ipnmiy8v7o7rvf8dln9u22",
+     "n": "2023 JENA done - ongoing JENA (2025)"
+    },
+    {
+     "g": "hum",
+     "t": "HNRP",
+     "u": "https://educationcluster.app.box.com/file/2114017711177?s=24bj7tav9v8qjocguhqx12ntat7eugi1",
+     "n": ""
+    },
+    {
+     "g": "dev",
+     "t": "National Education Sector Plan",
+     "u": "https://unesco.sharepoint.com/sites/EducationinEmergencies/Shared%20Documents/Global%20Coordination%20and%20Partnerships/01.%20Global%20Mechanisms%20and%20Partnerships/ISEEC/ISEEC%20Mapping%202025/",
+     "n": "2020-2029"
+    },
+    {
+     "g": "dev",
+     "t": "Transitional Education Plan",
+     "u": "https://educationcluster.box.com/s/dfyj9mj3zzo0sup5st2yphq9igemlzz2",
+     "n": ""
+    },
+    {
+     "g": "dev",
+     "t": "GPE partnership compact",
+     "u": "https://www.globalpartnership.org/fr/content/pacte-de-partenariat-republique-centrafricaine-2023",
+     "n": "2023-2027"
+    }
+   ],
+   "ops": [
+    {
+     "k": "cs",
+     "t": "Mapped cluster strategy has ended. A strategy update is an entry point to align with sector plan priorities."
+    },
+    {
+     "k": "aa",
+     "t": "No anticipatory action / preparedness plan mapped. See guidance on contingency planning with the MoE."
+    }
+   ]
+  },
+  {
+   "c": "Chad",
+   "st": "Activated cluster",
+   "stc": "act",
+   "leg": true,
+   "legn": "",
+   "gpeca": "PAM",
+   "ecw": false,
+   "gpe": true,
+   "gpet": "2023-2027",
+   "gpem": "N/A",
+   "rewg": true,
+   "na": "N/A - used Secondary data",
+   "esa": "2024",
+   "cs": "2019 strategy (being updated, timeline N/A)",
+   "aa": "Anticipatory Action Framework for Drought in Chad (Final Version: October 2022 - OCHA)",
+   "aaY": true,
+   "nesp": "2018-2020",
+   "tep": "N/A",
+   "ar": "",
+   "mtr": "",
+   "cm": "Strategic Plan is mor eof an Action Plan in Excel Form",
+   "r_cs": [
+    2019,
+    2019
+   ],
+   "r_nesp": [
+    2018,
+    2020
+   ],
+   "r_gpe": [
+    2023,
+    2027
+   ],
+   "docs": [
+    {
+     "g": "needs",
+     "t": "Other system reports",
+     "u": "https://www.iicba.unesco.org/fr/chad",
+     "n": ""
+    },
+    {
+     "g": "hum",
+     "t": "Education Cluster Strategy",
+     "u": "https://educationcluster.box.com/s/3t1i1iox1awtadgn40hya41l2ngsktve",
+     "n": "2019 strategy (being updated, timeline N/A)"
+    },
+    {
+     "g": "hum",
+     "t": "HNRP",
+     "u": "https://educationcluster.box.com/s/goq5rv6miotkjju8ldvctlc3a3zxdad5",
+     "n": ""
+    },
+    {
+     "g": "hum",
+     "t": "Anticipatory action / preparedness plan",
+     "u": "https://educationcluster.app.box.com/file/2093393891987",
+     "n": ""
+    },
+    {
+     "g": "dev",
+     "t": "National Education Sector Plan",
+     "u": "https://educationcluster.box.com/s/832os5lrgut106m5q3q9rqk65neh1yoi",
+     "n": "2018-2020"
+    },
+    {
+     "g": "dev",
+     "t": "GPE partnership compact",
+     "u": "https://www.globalpartnership.org/fr/content/pacte-de-partenariat-tchad-2023",
+     "n": "2023-2027"
+    }
+   ],
+   "ops": [
+    {
+     "k": "nesp0",
+     "t": "Mapped NESP has ended or is not available. Check the status of the next plan or a Transitional Education Plan."
+    },
+    {
+     "k": "cs",
+     "t": "Mapped cluster strategy has ended. A strategy update is an entry point to align with sector plan priorities."
+    }
+   ]
+  },
+  {
+   "c": "Colombia",
+   "st": "Activated cluster - transition discussions halted",
+   "stc": "halt",
+   "leg": false,
+   "legn": "",
+   "gpeca": "N/A",
+   "ecw": false,
+   "gpe": false,
+   "gpet": "No",
+   "gpem": "No",
+   "rewg": false,
+   "na": "2020 JENA",
+   "esa": "2019",
+   "cs": "2023-2025",
+   "aa": "N/A",
+   "aaY": false,
+   "nesp": "2022-2026",
+   "tep": "N/A",
+   "ar": "",
+   "mtr": "",
+   "cm": "•\tInter-Agency Network for Education in Emergency Situations Emergencies (INEE) (2025). Emergency Education in the Framework of the Public Policy on Comprehensive School Risk Management and Emergency Education at Colombia\n•\tDeclaration and action plan for safe schools in Colombia (2023-2024) https://www.mineducacion.gov.co/1780/articles-418408_archivo_pdf_2.pdf",
+   "r_cs": [
+    2023,
+    2025
+   ],
+   "r_nesp": [
+    2022,
+    2026
+   ],
+   "r_gpe": null,
+   "docs": [
+    {
+     "g": "needs",
+     "t": "Joint Education Needs Assessment",
+     "u": "https://educationcluster.box.com/s/8d478efddy6yzt2dqutklliggkur51t3",
+     "n": "2020 JENA"
+    },
+    {
+     "g": "needs",
+     "t": "Education Sector Analysis",
+     "u": "https://open.unicef.org/sites/transparency/files/2020-06/Colombia-TP4-2018.pdf",
+     "n": "2019"
+    },
+    {
+     "g": "needs",
+     "t": "Other system reports",
+     "u": "https://um.fi/documents/384951/0/Education-sector+in+Colombia+120723+%281%29.pdf/ac4c473e-bb6c-55bd-b78e-2fe35e1f8700?t=1689275481032",
+     "n": ""
+    },
+    {
+     "g": "hum",
+     "t": "Education Cluster Strategy",
+     "u": "https://educationcluster.box.com/s/23bvskykwqehxvl0i4d5yyes30pz0dt0",
+     "n": "2023-2025"
+    },
+    {
+     "g": "hum",
+     "t": "HNRP",
+     "u": "https://educationcluster.box.com/s/tnhxfi0wn8h014dg9tl95k6v1oyzltuz",
+     "n": ""
+    },
+    {
+     "g": "dev",
+     "t": "National Education Sector Plan",
+     "u": "https://www.mineducacion.gov.co/1780/articles-417005_brochure_2.pdf",
+     "n": "2022-2026"
+    }
+   ],
+   "ops": [
+    {
+     "k": "nesp",
+     "t": "NESP ends 2026: renewal process likely under way or starting. Engage early in the sector analysis and plan design."
+    },
+    {
+     "k": "cs",
+     "t": "Mapped cluster strategy has ended. A strategy update is an entry point to align with sector plan priorities."
+    },
+    {
+     "k": "aa",
+     "t": "No anticipatory action / preparedness plan mapped. See guidance on contingency planning with the MoE."
+    }
+   ]
+  },
+  {
+   "c": "DRC",
+   "st": "Activated cluster",
+   "stc": "act",
+   "leg": true,
+   "legn": "Cadre de concertation sectorielle (CCS)",
+   "gpeca": "FCDO",
+   "ecw": false,
+   "gpe": true,
+   "gpet": "2023-2027",
+   "gpem": "Apr 2026",
+   "rewg": false,
+   "na": "2023 JENA",
+   "esa": "2022",
+   "cs": "2024-2025",
+   "aa": "Guidance Note for the Implementation of Child-Centered Anticipatory Action in the DRC",
+   "aaY": true,
+   "nesp": "2016 - 2025",
+   "tep": "N/A",
+   "ar": "Last sectorial review 2024",
+   "mtr": "",
+   "cm": "Evaluation of the NESP this year and elaboration of a transition plan 2026 - 2030\nElaboration of a new national strategy in EiE 2025 - 2029",
+   "r_cs": [
+    2024,
+    2025
+   ],
+   "r_nesp": [
+    2016,
+    2025
+   ],
+   "r_gpe": [
+    2023,
+    2027
+   ],
+   "docs": [
+    {
+     "g": "needs",
+     "t": "Joint Education Needs Assessment",
+     "u": "https://educationcluster.box.com/s/8l132yyvgurn91o3y89sgpwogv9panqz",
+     "n": "2023 JENA"
+    },
+    {
+     "g": "needs",
+     "t": "Education Sector Analysis",
+     "u": "https://www.unesco.org/fr/articles/la-rdc-se-dote-dun-3eme-rapport-detat-du-systeme-educatif-national-resen",
+     "n": "2022"
+    },
+    {
+     "g": "needs",
+     "t": "Other system reports",
+     "u": "https://open.unicef.org/sites/transparency/files/2020-06/DRC-TP4-2018.pdf",
+     "n": ""
+    },
+    {
+     "g": "hum",
+     "t": "Education Cluster Strategy",
+     "u": "https://educationcluster.box.com/s/brwluylxutvltvu1awi12g43if5baqiv",
+     "n": "2024-2025"
+    },
+    {
+     "g": "hum",
+     "t": "HNRP",
+     "u": "https://educationcluster.box.com/s/ce641c4s9euqv4d1r35vehw0a5j68xaj",
+     "n": ""
+    },
+    {
+     "g": "hum",
+     "t": "Anticipatory action / preparedness plan",
+     "u": "https://educationcluster.app.box.com/file/2093394110047?s=l9cgg25c2rylxjqz0j1yhqngrvc3umsr",
+     "n": ""
+    },
+    {
+     "g": "dev",
+     "t": "National Education Sector Plan",
+     "u": "https://www.globalpartnership.org/fr/content/strategie-sectorielle-de-leducation-et-de-la-formation-2016-2025-rd-congo",
+     "n": "2016 - 2025"
+    },
+    {
+     "g": "dev",
+     "t": "GPE partnership compact",
+     "u": "https://www.globalpartnership.org/fr/content/pacte-de-partenariat-republique-democratique-du-congo-2022",
+     "n": "2023-2027"
+    }
+   ],
+   "ops": [
+    {
+     "k": "nesp0",
+     "t": "Mapped NESP has ended or is not available. Check the status of the next plan or a Transitional Education Plan."
+    },
+    {
+     "k": "cs",
+     "t": "Mapped cluster strategy has ended. A strategy update is an entry point to align with sector plan priorities."
+    }
+   ]
+  },
+  {
+   "c": "Ethiopia",
+   "st": "Activated cluster",
+   "stc": "act",
+   "leg": true,
+   "legn": "Education Technical Working Group",
+   "gpeca": "FCDO",
+   "ecw": false,
+   "gpe": true,
+   "gpet": "2023-2027",
+   "gpem": "Aug 2026",
+   "rewg": true,
+   "na": "2023 JENA. No new JENA planned.",
+   "esa": "Being conducted in 2025",
+   "cs": "2023-2025 Plan to develop a new strategy in early 2026",
+   "aa": "Ethiopia Contingency Plan for Anticipatory Action and Rapid Response (2026)",
+   "aaY": true,
+   "nesp": "New NESP development starting in Dec 2025",
+   "tep": "Ethiopia Education Transformation Programme",
+   "ar": "",
+   "mtr": "",
+   "cm": "",
+   "r_cs": [
+    2023,
+    2025
+   ],
+   "r_nesp": [
+    2025,
+    2025
+   ],
+   "r_gpe": [
+    2023,
+    2027
+   ],
+   "docs": [
+    {
+     "g": "needs",
+     "t": "Joint Education Needs Assessment",
+     "u": "https://educationcluster.box.com/s/tc86k566umb3frtng5u46di53ekykh5r",
+     "n": "2023 JENA. No new JENA planned."
+    },
+    {
+     "g": "needs",
+     "t": "Other system reports",
+     "u": "https://moe.gov.et/storage/Books/ESAA%202022-23%20Final.pdf",
+     "n": ""
+    },
+    {
+     "g": "hum",
+     "t": "Education Cluster Strategy",
+     "u": "https://educationcluster.box.com/s/8gmq0jmib1w1vg5hi61qynwdnbr8qg7v",
+     "n": "2023-2025 Plan to develop a new strategy in early 2026"
+    },
+    {
+     "g": "dev",
+     "t": "National Education Sector Plan",
+     "u": "https://www.globalpartnership.org/content/education-sector-development-plan-2020-2025-ethiopia",
+     "n": "New NESP development starting in Dec 2025"
+    },
+    {
+     "g": "dev",
+     "t": "Transitional Education Plan",
+     "u": "https://www.dpgethiopia.org/wp-content/uploads/2024/03/Ethiopia-Education-Transformation-Program-proposal-.pdf",
+     "n": ""
+    },
+    {
+     "g": "dev",
+     "t": "GPE partnership compact",
+     "u": "https://educationcluster.box.com/s/ytbv93nugo6tgibe4s0nqwvxrog6i1dz",
+     "n": "2023-2027"
+    }
+   ],
+   "ops": [
+    {
+     "k": "nesp0",
+     "t": "Mapped NESP has ended or is not available. Check the status of the next plan or a Transitional Education Plan."
+    },
+    {
+     "k": "cs",
+     "t": "Mapped cluster strategy has ended. A strategy update is an entry point to align with sector plan priorities."
+    }
+   ]
+  },
+  {
+   "c": "Haiti",
+   "st": "Activated cluster",
+   "stc": "act",
+   "leg": false,
+   "legn": "",
+   "gpeca": "Inter-American Development Bank",
+   "ecw": false,
+   "gpe": true,
+   "gpet": "N/A",
+   "gpem": "N/A",
+   "rewg": false,
+   "na": "2021 JENA and 2025 JENA",
+   "esa": "2023",
+   "cs": "N/A - only advocacy strategy in 2024",
+   "aa": "HAITI - Plan National d’Adaptation au Changement Climatique",
+   "aaY": true,
+   "nesp": "2023",
+   "tep": "N/A",
+   "ar": "",
+   "mtr": "",
+   "cm": "",
+   "r_cs": [
+    2024,
+    2024
+   ],
+   "r_nesp": [
+    2023,
+    2023
+   ],
+   "r_gpe": null,
+   "docs": [
+    {
+     "g": "needs",
+     "t": "Joint Education Needs Assessment",
+     "u": "https://educationcluster.box.com/s/h1hyqp08yfco5yzg7n0wnbrkt2m9mshs",
+     "n": "2021 JENA and 2025 JENA"
+    },
+    {
+     "g": "needs",
+     "t": "Other system reports",
+     "u": "https://www.ibe.unesco.org/sites/default/files/medias/fichiers/2024/04/FINAL_FDR_2023.pdf",
+     "n": ""
+    },
+    {
+     "g": "hum",
+     "t": "Education Cluster Strategy",
+     "u": "https://educationcluster.box.com/s/kfrpi7l4se7r89vsuzstxi08zg874bqm",
+     "n": "N/A - only advocacy strategy in 2024"
+    },
+    {
+     "g": "hum",
+     "t": "HNRP",
+     "u": "https://educationcluster.box.com/s/6kvtvk80a74q1qkyrhe1tx6uh3cvlbso",
+     "n": ""
+    },
+    {
+     "g": "hum",
+     "t": "Anticipatory action / preparedness plan",
+     "u": "https://educationcluster.app.box.com/file/2081245859253",
+     "n": "HAITI - Plan National d’Adaptation au Changement Climatique"
+    },
+    {
+     "g": "dev",
+     "t": "National Education Sector Plan",
+     "u": "https://www.globalpartnership.org/node/document/download?file=document/file/2023-11-program-document-haiti.pdf",
+     "n": "2023"
+    },
+    {
+     "g": "dev",
+     "t": "GPE partnership compact",
+     "u": "https://www.globalpartnership.org/fr/content/pacte-de-partenariat-haiti-2024",
+     "n": "N/A"
+    }
+   ],
+   "ops": [
+    {
+     "k": "nesp0",
+     "t": "Mapped NESP has ended or is not available. Check the status of the next plan or a Transitional Education Plan."
+    },
+    {
+     "k": "cs",
+     "t": "Mapped cluster strategy has ended. A strategy update is an entry point to align with sector plan priorities."
+    }
+   ]
+  },
+  {
+   "c": "Lebanon",
+   "st": "Activated sector (different architecture but de-facto cluster)",
+   "stc": "sec",
+   "leg": true,
+   "legn": "",
+   "gpeca": "UNESCO",
+   "ecw": true,
+   "gpe": false,
+   "gpet": "N/A",
+   "gpem": "N/A",
+   "rewg": false,
+   "na": "2025 JENA data collection ongoing",
+   "esa": "ESA planned for Q4 of 2025",
+   "cs": "N/A - annual response plan acts as a strategy",
+   "aa": "",
+   "aaY": false,
+   "nesp": "2021-2025 Development of a new plan is expected to begin in Q4 of 2025",
+   "tep": "N/A",
+   "ar": "",
+   "mtr": "Mid-Term Review for the Five-year General Education Plan 2021-2025",
+   "cm": "LEG was established in January 2025, and the Compact Working Group was established in June 2025 and tasked with the mission of conducting the Enabling Factors Analysis and developing the Partnership Compact for Lebanon, both expected to be concluded and finalzied by October 2025.",
+   "r_cs": null,
+   "r_nesp": [
+    2021,
+    2025
+   ],
+   "r_gpe": null,
+   "docs": [
+    {
+     "g": "needs",
+     "t": "Other system reports",
+     "u": "../../../h_addam/UNESCO/Beirut%20Team%20-%20Documents/Lebanon%20education%20team/Lebanon%20Briefs/Meeting%20with%20Minister%20Feb%202025/Mid-term%20Review%20General%20Education%205YP.pdf",
+     "n": ""
+    },
+    {
+     "g": "hum",
+     "t": "HNRP",
+     "u": "https://educationcluster.box.com/s/zytsfjxta9gbg9135l4uppu8r6n8rpj4",
+     "n": ""
+    },
+    {
+     "g": "dev",
+     "t": "National Education Sector Plan",
+     "u": "https://www.mehe.gov.lb/ar/SiteAssets/Lists/News/AllItems/5YP%20MEHE-GE%20__amend1_%20Feb%202022.pdf",
+     "n": "2021-2025 Development of a new plan is expected to begin in Q4 of 2025"
+    },
+    {
+     "g": "rev",
+     "t": "Mid-term NESP review",
+     "u": "../../../h_addam/UNESCO/Beirut%20Team%20-%20Documents/Lebanon%20education%20team/Lebanon%20Briefs/Meeting%20with%20Minister%20Feb%202025/Mid-term%20Review%20General%20Education%205YP.pdf",
+     "n": ""
+    }
+   ],
+   "ops": [
+    {
+     "k": "nesp0",
+     "t": "Mapped NESP has ended or is not available. Check the status of the next plan or a Transitional Education Plan."
+    },
+    {
+     "k": "cs",
+     "t": "Mapped cluster strategy has ended. A strategy update is an entry point to align with sector plan priorities."
+    },
+    {
+     "k": "aa",
+     "t": "No anticipatory action / preparedness plan mapped. See guidance on contingency planning with the MoE."
+    }
+   ]
+  },
+  {
+   "c": "Mali",
+   "st": "Activated cluster",
+   "stc": "act",
+   "leg": true,
+   "legn": "Cadre Partenarial",
+   "gpeca": "Care International/FONGIM (Forum des ONG Internationales au Mali)",
+   "ecw": false,
+   "gpe": true,
+   "gpet": "2025-2029",
+   "gpem": "N/A",
+   "rewg": false,
+   "na": "2022 JENA",
+   "esa": "N/A",
+   "cs": "2023-2025",
+   "aa": "Guidance Note: Rapid Response in Education in Mali",
+   "aaY": true,
+   "nesp": "2019-2028",
+   "tep": "N/A",
+   "ar": "The annual review of the performance of the ESP takes places around december.",
+   "mtr": "",
+   "cm": "",
+   "r_cs": [
+    2023,
+    2025
+   ],
+   "r_nesp": [
+    2019,
+    2028
+   ],
+   "r_gpe": [
+    2025,
+    2029
+   ],
+   "docs": [
+    {
+     "g": "needs",
+     "t": "Joint Education Needs Assessment",
+     "u": "https://educationcluster.box.com/s/wjqhn5jdiibe7mlezqwvbq1d0jlw91rd",
+     "n": "2022 JENA"
+    },
+    {
+     "g": "needs",
+     "t": "Other system reports",
+     "u": "https://open.unicef.org/sites/transparency/files/2020-06/Mali-TP4-2018.pdf",
+     "n": ""
+    },
+    {
+     "g": "hum",
+     "t": "Education Cluster Strategy",
+     "u": "https://educationcluster.box.com/s/qvxybruqwe9c960ak9fyb0c7ok9xbett",
+     "n": "2023-2025"
+    },
+    {
+     "g": "hum",
+     "t": "HNRP",
+     "u": "https://reliefweb.int/report/mali/mali-2026-humanitarian-needs-and-response-plan-executive-summary",
+     "n": ""
+    },
+    {
+     "g": "hum",
+     "t": "Anticipatory action / preparedness plan",
+     "u": "https://educationcluster.app.box.com/file/2159956838148",
+     "n": "Guidance Note: Rapid Response in Education in Mali"
+    },
+    {
+     "g": "dev",
+     "t": "National Education Sector Plan",
+     "u": "https://educationcluster.box.com/s/dot9so0jwqu86ayfdn0ccxmqe4d8g4dz",
+     "n": "2019-2028"
+    },
+    {
+     "g": "dev",
+     "t": "GPE partnership compact",
+     "u": "https://www.globalpartnership.org/fr/content/pacte-de-partenariat-mali-2024",
+     "n": "2025-2029"
+    }
+   ],
+   "ops": [
+    {
+     "k": "nesp",
+     "t": "NESP ends 2028: renewal process likely under way or starting. Engage early in the sector analysis and plan design."
+    },
+    {
+     "k": "cs",
+     "t": "Mapped cluster strategy has ended. A strategy update is an entry point to align with sector plan priorities."
+    }
+   ]
+  },
+  {
+   "c": "Mozambique",
+   "st": "Activated cluster",
+   "stc": "act",
+   "leg": true,
+   "legn": "UNICEF",
+   "gpeca": "UNICEF",
+   "ecw": false,
+   "gpe": true,
+   "gpet": "2024-2029",
+   "gpem": "N/A",
+   "rewg": false,
+   "na": "N/A - used Secondary data",
+   "esa": "2019",
+   "cs": "MoE strategy EiE , with contributions from Cluster 2020-2029",
+   "aa": "",
+   "aaY": false,
+   "nesp": "2020-2029",
+   "tep": "N/A",
+   "ar": "Annual Review Meeting (RAR) takes place annually between March and April.",
+   "mtr": "The Mid Term review is currently in the preparation process. The ToRs are already finalized.",
+   "cm": "The education sector is currently being restructured in the context of the implementation of the new law (Law No.18/2018). The Sector is working on the improvement of quality education by improving teacher effectiveness, promoting gender equity, strengthening school management, with the focus on the implementation of new curriculum for Basic Schools. Education in Emergiencies is also another area of concern of the education sector as climate change, extreme weather conditions such as cyclones and floodings, and armed conflicts have been constantly occuring with disruptions on the teaching and learning process.",
+   "r_cs": [
+    2020,
+    2029
+   ],
+   "r_nesp": [
+    2020,
+    2029
+   ],
+   "r_gpe": [
+    2024,
+    2029
+   ],
+   "docs": [
+    {
+     "g": "needs",
+     "t": "Education Sector Analysis",
+     "u": "https://unesdoc.unesco.org/ark:/48223/pf0000371701?posInSet=1&queryId=N-EXPLORE-fdef528d-f1c5-465b-9ae7-9f7a50bc411c",
+     "n": "2019"
+    },
+    {
+     "g": "hum",
+     "t": "Education Cluster Strategy",
+     "u": "https://educationcluster.box.com/s/4lev8eg7jxpbvwu9pllcwuiu36rfif4t",
+     "n": "MoE strategy EiE , with contributions from Cluster 2020-2029"
+    },
+    {
+     "g": "hum",
+     "t": "HNRP",
+     "u": "https://educationcluster.app.box.com/file/2097865120363?s=m4m8bavz5txozqcj2tywiocjhcxi7mtk",
+     "n": ""
+    },
+    {
+     "g": "dev",
+     "t": "National Education Sector Plan",
+     "u": "https://www.globalpartnership.org/content/strategic-education-plan-2020-2029-mozambique",
+     "n": "2020-2029"
+    },
+    {
+     "g": "dev",
+     "t": "GPE partnership compact",
+     "u": "https://www.globalpartnership.org/content/mozambique-partnership-compact-2024",
+     "n": "2024-2029"
+    }
+   ],
+   "ops": [
+    {
+     "k": "aa",
+     "t": "No anticipatory action / preparedness plan mapped. See guidance on contingency planning with the MoE."
+    }
+   ]
+  },
+  {
+   "c": "Myanmar",
+   "st": "Activated cluster",
+   "stc": "act",
+   "leg": true,
+   "legn": "The Education Sector Representative Group (ESRG) functions as the equivalent of the Local Education Group (LEG) for Myanmar.",
+   "gpeca": "UNESCO",
+   "ecw": true,
+   "gpe": false,
+   "gpet": "N/A",
+   "gpem": "N/A",
+   "rewg": false,
+   "na": "2023  JENA supported by GEC",
+   "esa": "ESA ongoing for 2025",
+   "cs": "2022-2025. About to develop a Bridge Strategy that will allow engagement in JRF and a fully flagged new strategy that aligns with JRF next year",
+   "aa": "",
+   "aaY": false,
+   "nesp": "2016-2021\n2022 - 2030",
+   "tep": "Joint Response Framework (2025 - 2028) development ongoing",
+   "ar": "JRF (2022 - 2025) final review process ongoing.",
+   "mtr": "",
+   "cm": "Myanmar’s education sector faced major disruption from COVID‑19 and the 2021 military takeover, dismantling traditional coordination. In response, partners formed the ESG for inclusive coordination and the ESRG equivalent to a Local Education Group (LEG) to oversee global grants and sector leadership.\n\nThe Joint Response Framework (JRF) 2022–2025, launched in 2022, guided support for vulnerable learners; development of the JRF 2026–2028 is now underway. By 2025, the ESRG merged with EDPG to streamline decision-making and coordination.\n\nImportantly, no development partners endorsed the military-appointed State Administration Council’s National Education Strategic Plan (NESP) 2022–2030, reinforcing the legitimacy of the ESG/ESRG framework instead.",
+   "r_cs": [
+    2022,
+    2025
+   ],
+   "r_nesp": [
+    2022,
+    2030
+   ],
+   "r_gpe": null,
+   "docs": [
+    {
+     "g": "needs",
+     "t": "Joint Education Needs Assessment",
+     "u": "https://educationcluster.box.com/s/g53dvrssg4dgjlpjhatz6gc37gxbc5hx",
+     "n": "2023  JENA supported by GEC"
+    },
+    {
+     "g": "hum",
+     "t": "Education Cluster Strategy (1)",
+     "u": "https://educationcluster.box.com/s/ay65ju1cutbxc3c01e8r6h4xhq9wyyf7",
+     "n": ""
+    },
+    {
+     "g": "hum",
+     "t": "Education Cluster Strategy (2)",
+     "u": "https://educationcluster.box.com/s/h3b9nnlrjcvv81azrcmm4g9hhafgycbs",
+     "n": ""
+    },
+    {
+     "g": "hum",
+     "t": "HNRP",
+     "u": "https://educationcluster.box.com/s/vde4k8nfsxot85qksspuaetwkwl5be75",
+     "n": ""
+    },
+    {
+     "g": "dev",
+     "t": "National Education Sector Plan (1)",
+     "u": "https://www.globalpartnership.org/content/education-sector-plan-2016-2021-myanmar",
+     "n": "2016-2021\n2022 - 2030"
+    },
+    {
+     "g": "dev",
+     "t": "National Education Sector Plan (2)",
+     "u": "https://www.moe.gov.mm/sites/default/files/NESP%202021-2030Eng.pdf",
+     "n": "2016-2021\n2022 - 2030"
+    }
+   ],
+   "ops": [
+    {
+     "k": "cs",
+     "t": "Mapped cluster strategy has ended. A strategy update is an entry point to align with sector plan priorities."
+    },
+    {
+     "k": "aa",
+     "t": "No anticipatory action / preparedness plan mapped. See guidance on contingency planning with the MoE."
+    }
+   ]
+  },
+  {
+   "c": "Niger",
+   "st": "Activated cluster",
+   "stc": "act",
+   "leg": true,
+   "legn": "Education Local Partener Groupe (Groupe des Partenaires Locaux pour l'Education)\n\nGPLE",
+   "gpeca": "Coopération Suisse",
+   "ecw": false,
+   "gpe": true,
+   "gpet": "2023-2029",
+   "gpem": "TBD",
+   "rewg": true,
+   "na": "2022 JENA, ongoing JENA (2025)",
+   "esa": "N/A",
+   "cs": "2023-2025",
+   "aa": "Anticipatory Action (AA) Framework – Education: Drought and Floods in Niger",
+   "aaY": true,
+   "nesp": "2014-2024",
+   "tep": "Niger Education Transition Plan 2020-2022",
+   "ar": "",
+   "mtr": "",
+   "cm": "Refugee education issues are discussed in the Cluster meetings",
+   "r_cs": [
+    2023,
+    2025
+   ],
+   "r_nesp": [
+    2014,
+    2024
+   ],
+   "r_gpe": [
+    2023,
+    2029
+   ],
+   "docs": [
+    {
+     "g": "needs",
+     "t": "Joint Education Needs Assessment",
+     "u": "https://educationcluster.box.com/s/a8lrdxkmtl73e178095qia4y1rieir5g",
+     "n": "2022 JENA, ongoing JENA (2025)"
+    },
+    {
+     "g": "needs",
+     "t": "Other system reports",
+     "u": "https://open.unicef.org/sites/transparency/files/2020-06/Niger-TP4-2018.pdf",
+     "n": ""
+    },
+    {
+     "g": "hum",
+     "t": "Education Cluster Strategy",
+     "u": "https://educationcluster.box.com/s/ulv3v8q4upqst5dhx38zu6vtiuccspdu",
+     "n": "2023-2025"
+    },
+    {
+     "g": "hum",
+     "t": "HNRP",
+     "u": "https://educationcluster.box.com/s/nu70ruc431l2zvxw2vcuhbe25y98g56y",
+     "n": ""
+    },
+    {
+     "g": "hum",
+     "t": "Anticipatory action / preparedness plan",
+     "u": "https://educationcluster.app.box.com/file/2093398831195?s=ol4rxc0r8jzkqzpk7jso7uqmvcgq8lxz",
+     "n": ""
+    },
+    {
+     "g": "dev",
+     "t": "National Education Sector Plan",
+     "u": "https://educationcluster.box.com/s/lpom326zlhq2hvywgdu1brp9tvh3ezlr",
+     "n": "2014-2024"
+    },
+    {
+     "g": "dev",
+     "t": "Transitional Education Plan",
+     "u": "https://educationcluster.box.com/s/qbznzbiz38h5dji6s6siu0ncos93osfd",
+     "n": ""
+    },
+    {
+     "g": "dev",
+     "t": "GPE partnership compact",
+     "u": "https://www.globalpartnership.org/fr/content/pacte-de-partenariat-niger-2023",
+     "n": "2023-2029"
+    }
+   ],
+   "ops": [
+    {
+     "k": "nesp0",
+     "t": "Mapped NESP has ended or is not available. Check the status of the next plan or a Transitional Education Plan."
+    },
+    {
+     "k": "cs",
+     "t": "Mapped cluster strategy has ended. A strategy update is an entry point to align with sector plan priorities."
+    }
+   ]
+  },
+  {
+   "c": "Nigeria",
+   "st": "Activated cluster - transition planned",
+   "stc": "plan",
+   "leg": true,
+   "legn": "Nigeria Education Group (NEG)",
+   "gpeca": "Foreign, Commonwealth and Development Office (FCDO )",
+   "ecw": false,
+   "gpe": true,
+   "gpet": "2024 - 2027",
+   "gpem": "Jun 2026",
+   "rewg": false,
+   "na": "2023 JENA ongoing JENA (2025)",
+   "esa": "2021",
+   "cs": "2024-2026",
+   "aa": "Education Cluster Contingency Plan for Northeast Nigeria (June 2023 - January 2024)",
+   "aaY": true,
+   "nesp": "Sokoto: 2011-2020\nKatsina: 2011-2020\nKatsina: 2009-2018\nKaduna: 2006-2015\nJigawa: 2013-2022",
+   "tep": "ROADMAP FOR THE NIGERIAN\nEDUCATION SECTOR (2024 - 2027)",
+   "ar": "",
+   "mtr": "",
+   "cm": "",
+   "r_cs": [
+    2024,
+    2026
+   ],
+   "r_nesp": [
+    2011,
+    2020
+   ],
+   "r_gpe": [
+    2024,
+    2027
+   ],
+   "docs": [
+    {
+     "g": "needs",
+     "t": "Joint Education Needs Assessment",
+     "u": "https://educationcluster.box.com/s/afjreol9l5ikbonpwrq7levkfbxy8m1q",
+     "n": "2023 JENA ongoing JENA (2025)"
+    },
+    {
+     "g": "needs",
+     "t": "Education Sector Analysis",
+     "u": "https://educationcluster.box.com/s/z0f53jul4dxdswrezezyvtv0slv3ypff",
+     "n": "2021"
+    },
+    {
+     "g": "hum",
+     "t": "Education Cluster Strategy",
+     "u": "https://educationcluster.box.com/s/45s8jcv13srmxr3dpavn5pif6qdnczyt",
+     "n": "2024-2026"
+    },
+    {
+     "g": "hum",
+     "t": "HNRP",
+     "u": "https://educationcluster.box.com/s/700raw1u7wjo9c28i59ahvv1xbmlbsp0",
+     "n": ""
+    },
+    {
+     "g": "hum",
+     "t": "Anticipatory action / preparedness plan",
+     "u": "https://educationcluster.app.box.com/file/1289797041119",
+     "n": ""
+    },
+    {
+     "g": "dev",
+     "t": "National Education Sector Plan",
+     "u": "https://educationcluster.box.com/s/tljh74fdjby6n5ne4qpzq9xjy1rglac6",
+     "n": ""
+    },
+    {
+     "g": "dev",
+     "t": "Transitional Education Plan",
+     "u": "https://fmeresources.com.ng/wp-content/uploads/2024/10/FME-ROADMAP.pdf",
+     "n": ""
+    },
+    {
+     "g": "dev",
+     "t": "GPE partnership compact",
+     "u": "https://www.globalpartnership.org/node/document/download?file=document/file/2024-10-nigeria-partnership-compact.pdf",
+     "n": "2024 - 2027"
+    }
+   ],
+   "ops": [
+    {
+     "k": "nesp0",
+     "t": "Mapped NESP has ended or is not available. Check the status of the next plan or a Transitional Education Plan."
+    }
+   ]
+  },
+  {
+   "c": "oPt",
+   "st": "Activated cluster",
+   "stc": "act",
+   "leg": true,
+   "legn": "(Education Sector Working Group)",
+   "gpeca": "Ireland",
+   "ecw": false,
+   "gpe": false,
+   "gpet": "(Education Sector Strategy instead)",
+   "gpem": "N/A",
+   "rewg": false,
+   "na": "Will plan for a proper JENA when ceasefire materializes",
+   "esa": "N/A",
+   "cs": "2020-2021 The cluster was working at the new strategy in 2023 - process halted",
+   "aa": "GAZA STRIP: Floods Risk on Temporary Learning Spaces",
+   "aaY": true,
+   "nesp": "2017-2022",
+   "tep": "N/A",
+   "ar": "",
+   "mtr": "",
+   "cm": "",
+   "r_cs": [
+    2020,
+    2021
+   ],
+   "r_nesp": [
+    2017,
+    2022
+   ],
+   "r_gpe": null,
+   "docs": [
+    {
+     "g": "hum",
+     "t": "Education Cluster Strategy",
+     "u": "https://educationcluster.box.com/s/gqh895k5d3ohwqqjrpy0gsnon1pyzvz9",
+     "n": ""
+    },
+    {
+     "g": "hum",
+     "t": "HNRP",
+     "u": "https://educationcluster.box.com/s/g3m2dl4mvh7trca2vz4m2w8mkkl29kjp",
+     "n": ""
+    },
+    {
+     "g": "hum",
+     "t": "Anticipatory action / preparedness plan",
+     "u": "https://educationcluster.app.box.com/file/1672461918454",
+     "n": "GAZA STRIP: Floods Risk on Temporary Learning Spaces"
+    },
+    {
+     "g": "dev",
+     "t": "National Education Sector Plan",
+     "u": "https://www.lacs-mopic.ps/public/files/Strategies%20&%20Plans/Education%20Strategies/EN_ESSP%20(Update2020).pdf",
+     "n": "2017-2022"
+    }
+   ],
+   "ops": [
+    {
+     "k": "nesp0",
+     "t": "Mapped NESP has ended or is not available. Check the status of the next plan or a Transitional Education Plan."
+    },
+    {
+     "k": "cs",
+     "t": "Mapped cluster strategy has ended. A strategy update is an entry point to align with sector plan priorities."
+    }
+   ]
+  },
+  {
+   "c": "Somalia",
+   "st": "Activated cluster",
+   "stc": "act",
+   "leg": true,
+   "legn": "(Education Sector Committee (ESC))",
+   "gpeca": "European Union",
+   "ecw": false,
+   "gpe": true,
+   "gpet": "2023-2026",
+   "gpem": "Feb 2026",
+   "rewg": false,
+   "na": "2022",
+   "esa": "2022",
+   "cs": "2021-2023",
+   "aa": "EDUCATION EL NINO PREPAREDNESS AND RESPONSE ANALYSIS",
+   "aaY": true,
+   "nesp": "2022-2026",
+   "tep": "N/A",
+   "ar": "Joint sector review terms of reference. Federal Government of Somalia. 2019 | Documents | Global Partnership for Education",
+   "mtr": "The NESSP mid-term review was conducted over a six-month priod from October 2024 to April 2025.",
+   "cm": "",
+   "r_cs": [
+    2021,
+    2023
+   ],
+   "r_nesp": [
+    2022,
+    2026
+   ],
+   "r_gpe": [
+    2023,
+    2026
+   ],
+   "docs": [
+    {
+     "g": "needs",
+     "t": "Joint Education Needs Assessment",
+     "u": "https://educationcluster.box.com/s/dhtue680cie4vljeq07ay2qcz0w4rujs",
+     "n": "2022"
+    },
+    {
+     "g": "needs",
+     "t": "Education Sector Analysis",
+     "u": "https://educationcluster.box.com/s/hmeq8xmd8ik0b3vjtam4jwd1n262kcvu",
+     "n": "2022"
+    },
+    {
+     "g": "hum",
+     "t": "Education Cluster Strategy",
+     "u": "https://educationcluster.box.com/s/sb0uoa7rbes2dbiom32bir0w8egssyjx",
+     "n": "2021-2023"
+    },
+    {
+     "g": "hum",
+     "t": "HNRP",
+     "u": "https://educationcluster.app.box.com/file/2159046424189?s=eqd47da7dikasrumzn45ep3fgjv6ui44",
+     "n": ""
+    },
+    {
+     "g": "hum",
+     "t": "Anticipatory action / preparedness plan",
+     "u": "https://educationcluster.app.box.com/s/9mqk6zte1jrlksnvqw1jo77e0htf3aam/file/1498629390178",
+     "n": "EDUCATION EL NINO PREPAREDNESS AND RESPONSE ANALYSIS"
+    },
+    {
+     "g": "dev",
+     "t": "National Education Sector Plan",
+     "u": "https://educationcluster.box.com/s/qs09fl2hh8q7usyq7yet1n521g3mcu0f",
+     "n": "2022-2026"
+    },
+    {
+     "g": "dev",
+     "t": "GPE partnership compact",
+     "u": "https://www.globalpartnership.org/content/somalia-partnership-compact-2023",
+     "n": "2023-2026"
+    },
+    {
+     "g": "rev",
+     "t": "Annual review",
+     "u": "https://www.globalpartnership.org/content/joint-sector-review-terms-reference-federal-government-somalia-2019",
+     "n": ""
+    }
+   ],
+   "ops": [
+    {
+     "k": "nesp",
+     "t": "NESP ends 2026: renewal process likely under way or starting. Engage early in the sector analysis and plan design."
+    },
+    {
+     "k": "cs",
+     "t": "Mapped cluster strategy has ended. A strategy update is an entry point to align with sector plan priorities."
+    }
+   ]
+  },
+  {
+   "c": "South Sudan",
+   "st": "Activated cluster",
+   "stc": "act",
+   "leg": true,
+   "legn": "(LEG)",
+   "gpeca": "FCDO and USAID",
+   "ecw": true,
+   "gpe": true,
+   "gpet": "2024_2028 (5 years)",
+   "gpem": "Oct/Nov 2026",
+   "rewg": false,
+   "na": "2023",
+   "esa": "2023",
+   "cs": "2023-2025. Planning to develop a new one in early 2026",
+   "aa": "Yes, at regional level prepared by ICCG And Edu Cluster Flood prep plan",
+   "aaY": true,
+   "nesp": "2023-2027",
+   "tep": "Guidelines for the Implementation of the \nSouth Sudan Inclusive Education Policy \n2022-2030",
+   "ar": "This has not happened for the last three years and is planned for 2026 -UNESCO will lead this",
+   "mtr": "This is planned for 2026, First of its kind to be conducted in South Sudan- UNESCO will lead this",
+   "cm": "UNESCO is a member to a number of coordination mechanism for example member to the National Education Cluster and the Strategic  Advisory Group of National Education Cluster, Member of LEG , Co-chair of PMT UN Programme Management Team, Co-chair of the UN Results Group 3 of UNCT. The INEE Country Focal Point is a UNESCO Staff. UNESCO is also the co-chair of the National TVET Adhoc-Committee. Under MYRP UNESCO is technically guiding the Establishement of an EiE Unit at the National Ministry of General Education and Instruction to Strengthen EiE within the government structures.",
+   "r_cs": [
+    2023,
+    2025
+   ],
+   "r_nesp": [
+    2023,
+    2027
+   ],
+   "r_gpe": [
+    2024,
+    2028
+   ],
+   "docs": [
+    {
+     "g": "needs",
+     "t": "Joint Education Needs Assessment",
+     "u": "https://educationcluster.box.com/s/tjfjs8oqq9n5h63wkhcq3pkwcj4lh154",
+     "n": "2023"
+    },
+    {
+     "g": "needs",
+     "t": "Education Sector Analysis",
+     "u": "https://educationcluster.box.com/s/aitapk3amz48skjd893q98f3m162euy8",
+     "n": "2023"
+    },
+    {
+     "g": "hum",
+     "t": "Education Cluster Strategy",
+     "u": "https://educationcluster.box.com/s/338on52erqpcpq07i044j0e0c8zsb0cy",
+     "n": "2023-2025. Planning to develop a new one in early 2026"
+    },
+    {
+     "g": "hum",
+     "t": "HNRP",
+     "u": "https://educationcluster.box.com/s/hap3u29lz05lmcd475nbighrsyjq4u54",
+     "n": ""
+    },
+    {
+     "g": "dev",
+     "t": "National Education Sector Plan",
+     "u": "https://www.globalpartnership.org/content/general-education-sector-plan-2023-2027-south-sudan",
+     "n": "2023-2027"
+    },
+    {
+     "g": "dev",
+     "t": "Transitional Education Plan",
+     "u": "https://mogei.gov.ss/super/assets/documents/resources/231127_MoGEI_IE%20Strategy_Final%20Signed%202023.pdf",
+     "n": ""
+    },
+    {
+     "g": "dev",
+     "t": "GPE partnership compact",
+     "u": "https://www.globalpartnership.org/content/south-sudan-partnership-compact-2024",
+     "n": "2024_2028 (5 years)"
+    }
+   ],
+   "ops": [
+    {
+     "k": "nesp",
+     "t": "NESP ends 2027: renewal process likely under way or starting. Engage early in the sector analysis and plan design."
+    },
+    {
+     "k": "cs",
+     "t": "Mapped cluster strategy has ended. A strategy update is an entry point to align with sector plan priorities."
+    }
+   ]
+  },
+  {
+   "c": "Sudan",
+   "st": "Activated cluster",
+   "stc": "act",
+   "leg": true,
+   "legn": "(LEG) Local Education Group",
+   "gpeca": "UNESCO",
+   "ecw": true,
+   "gpe": false,
+   "gpet": "N/A",
+   "gpem": "N/A",
+   "rewg": false,
+   "na": "JENA in 2021 - data collection in some States ongoing in 2025",
+   "esa": "2024 (TBC)",
+   "cs": "2021 Strategy. Engaged in TEP development, plans to develop a new cluster strategy in 2026",
+   "aa": "Separate plans fro Dilling, Kadougli and Khartoum",
+   "aaY": true,
+   "nesp": "",
+   "tep": "UNESCO as GA, through the LEG, finalized the development of the Sudan TEP",
+   "ar": "Apr 2026",
+   "mtr": "",
+   "cm": "UNESCO is the CA for the LEG in Sudan led the development of the Sudan Transitonal Educatrion Plan and curently leading on acitivties related to the TEP. UNESCO is also member of the Education Cluster.",
+   "r_cs": [
+    2021,
+    2026
+   ],
+   "r_nesp": null,
+   "r_gpe": null,
+   "docs": [
+    {
+     "g": "needs",
+     "t": "Joint Education Needs Assessment",
+     "u": "https://educationcluster.box.com/s/7epb7dc5miti6ljc0ftbzaq3o9qdiwoa",
+     "n": "JENA in 2021 - data collection in some States ongoing in 2025"
+    },
+    {
+     "g": "hum",
+     "t": "Education Cluster Strategy",
+     "u": "https://educationcluster.box.com/s/kdc1v7v7acht0u6047lgegvtdqhlun9b",
+     "n": ""
+    },
+    {
+     "g": "hum",
+     "t": "HNRP",
+     "u": "https://educationcluster.box.com/s/7kzj72pl48g6v93xkhvqq5uwh9ukly32",
+     "n": ""
+    },
+    {
+     "g": "dev",
+     "t": "National Education Sector Plan",
+     "u": "https://www.globalpartnership.org/content/transitional-education-plan-2025-2027-sudan",
+     "n": ""
+    }
+   ],
+   "ops": [
+    {
+     "k": "nesp0",
+     "t": "Mapped NESP has ended or is not available. Check the status of the next plan or a Transitional Education Plan."
+    }
+   ]
+  },
+  {
+   "c": "Syria Damascus",
+   "st": "Activated cluster",
+   "stc": "act",
+   "leg": false,
+   "legn": "",
+   "gpeca": "unicef/Save the Children",
+   "ecw": false,
+   "gpe": false,
+   "gpet": "N/A",
+   "gpem": "N/A",
+   "rewg": false,
+   "na": "TBC JENA in 2026",
+   "esa": "2010-2015",
+   "cs": "N/A",
+   "aa": "Response Plan for Drought-Like Conditions in the Syrian Arab Republic (July – December 2025)\nInterim Emergency Response Plan for the As-Sweida Crisis (July – December 2025)\nHumanitarian Response Plan for the Syrian Arab Republic (Lattakia Wildfire)\nContingency Plan for Northeast Syria (December 2025)",
+   "aaY": true,
+   "nesp": "",
+   "tep": "N/A",
+   "ar": "",
+   "mtr": "",
+   "cm": "Merging into one Syria Damascus coordination mechanism is ongoing",
+   "r_cs": null,
+   "r_nesp": null,
+   "r_gpe": null,
+   "docs": [
+    {
+     "g": "needs",
+     "t": "Education Sector Analysis",
+     "u": "https://www.unicef.org/mena/media/6781/file/The%20effects%20of%20the%20crisis%20on%20education%20in%20areas%20controlled%20by%20the%20government%20of%20Syria%20(2010-2015).pdf.pdf",
+     "n": "2010-2015"
+    },
+    {
+     "g": "needs",
+     "t": "Other system reports",
+     "u": "https://reliefweb.int/report/syrian-arab-republic/fact-sheet-education-syria-january-december-2023",
+     "n": ""
+    },
+    {
+     "g": "hum",
+     "t": "HNRP",
+     "u": "https://reliefweb.int/report/syrian-arab-republic/syrian-arab-republic-2026-humanitarian-needs-and-response-plan-april-2026",
+     "n": ""
+    }
+   ],
+   "ops": [
+    {
+     "k": "nesp0",
+     "t": "Mapped NESP has ended or is not available. Check the status of the next plan or a Transitional Education Plan."
+    },
+    {
+     "k": "cs",
+     "t": "Mapped cluster strategy has ended. A strategy update is an entry point to align with sector plan priorities."
+    }
+   ]
+  },
+  {
+   "c": "Ukraine",
+   "st": "Transitioning",
+   "stc": "tr",
+   "leg": true,
+   "legn": "EDUCATION SECTORAL WORKING GROUP (ESWG)",
+   "gpeca": "UNESCO & UNICEF",
+   "ecw": false,
+   "gpe": false,
+   "gpet": "N/A",
+   "gpem": "N/A",
+   "rewg": false,
+   "na": "2022",
+   "esa": "N/A",
+   "cs": "2023-2025",
+   "aa": "N/A",
+   "aaY": false,
+   "nesp": "2023-2027",
+   "tep": "",
+   "ar": "",
+   "mtr": "",
+   "cm": "Education Cluster in Ukraine is in process of transition giving its' duties to ESWG (on the request of MESU). It is under discussion, Cluster will remain till the end of 2025 and might also keep some of resposnibilities which MESU is not capable to manage (such as MHPSS, learning losses and regional coordination). UNESCO is now coordinating Technical Task Group on MHPSS within Cluster and taking part in ESWG meetings. ESWG is becoming more active and invites co-coordinators for it's sub-groups (on General Secondary Education).",
+   "r_cs": [
+    2023,
+    2025
+   ],
+   "r_nesp": [
+    2023,
+    2027
+   ],
+   "r_gpe": null,
+   "docs": [
+    {
+     "g": "needs",
+     "t": "Joint Education Needs Assessment",
+     "u": "https://educationcluster.box.com/s/zc43t7n8mb01ihyj5p8pj8kekravqs63",
+     "n": "2022"
+    },
+    {
+     "g": "needs",
+     "t": "Other system reports",
+     "u": "https://mon.gov.ua/static-objects/mon/sites/1/mizhnarodna/2025/05/01/educatio-digest-2-0-2025.pdf",
+     "n": ""
+    },
+    {
+     "g": "hum",
+     "t": "Education Cluster Strategy",
+     "u": "https://educationcluster.box.com/s/ogv77gufblp07ou4el6s11i9veauyvxy",
+     "n": "2023-2025"
+    },
+    {
+     "g": "dev",
+     "t": "National Education Sector Plan",
+     "u": "https://mon.gov.ua/en/the-strategic-action-plan-of-the-moes-by-2027",
+     "n": "2023-2027"
+    }
+   ],
+   "ops": [
+    {
+     "k": "nesp",
+     "t": "NESP ends 2027: renewal process likely under way or starting. Engage early in the sector analysis and plan design."
+    },
+    {
+     "k": "cs",
+     "t": "Mapped cluster strategy has ended. A strategy update is an entry point to align with sector plan priorities."
+    },
+    {
+     "k": "aa",
+     "t": "No anticipatory action / preparedness plan mapped. See guidance on contingency planning with the MoE."
+    }
+   ]
+  },
+  {
+   "c": "Venezuela",
+   "st": "Activated cluster",
+   "stc": "act",
+   "leg": true,
+   "legn": "Is active the national cluster, education working group and subnational clusters",
+   "gpeca": "No GPE",
+   "ecw": false,
+   "gpe": false,
+   "gpet": "No",
+   "gpem": "No",
+   "rewg": false,
+   "na": "N/A - used Secondary data",
+   "esa": "Education Cluster Strategy Update for the 2024-2025 Humanitarian Response Plan, Venezuela",
+   "cs": "2022-2023 and 2024-2025",
+   "aa": "",
+   "aaY": false,
+   "nesp": "2024",
+   "tep": "N/A",
+   "ar": "",
+   "mtr": "",
+   "cm": "Note that ECW does not include Venezuela in the MYRF and only allows ERF. Another challenge is the absence of major donors from the education sector, such as GPE. It would be important that HQ could advocate with those actors. Currently, the scope of the response is greatly weakened by a lack of funds. UNESCO has recently joined the Education Cluster and the Education Outcomes Group. Remember that it is only with the last reform that Venezuela is under the management of the Havana Office",
+   "r_cs": [
+    2022,
+    2023
+   ],
+   "r_nesp": [
+    2024,
+    2024
+   ],
+   "r_gpe": null,
+   "docs": [
+    {
+     "g": "needs",
+     "t": "Education Sector Analysis",
+     "u": "https://app.box.com/file/1457983132438?s=qdzeolt5dvv95gne7shgxr5njg5ss415",
+     "n": ""
+    },
+    {
+     "g": "hum",
+     "t": "Education Cluster Strategy",
+     "u": "https://educationcluster.box.com/s/197vnhiaxielwkkg9i2dcq1zfj0r3tvf",
+     "n": "2022-2023 and 2024-2025"
+    },
+    {
+     "g": "hum",
+     "t": "HNRP",
+     "u": "https://reliefweb.int/report/venezuela-bolivarian-republic/venezuela-extension-del-plan-de-respuesta-humanitaria-2026?_gl=1*kareqr*_ga*MjQ0NTQzMDQ1LjE3ODM1ODA0NTg.*_ga_E60ZNX2F68*czE3ODYzNzA1NTMkbzIkZzAkdDE3ODYzNzA1NTMkajYwJGwwJGgw",
+     "n": ""
+    },
+    {
+     "g": "dev",
+     "t": "National Education Sector Plan",
+     "u": "https://www.mppe.gob.ve/plan-victoria-bicentenaria/",
+     "n": "2024"
+    }
+   ],
+   "ops": [
+    {
+     "k": "nesp0",
+     "t": "Mapped NESP has ended or is not available. Check the status of the next plan or a Transitional Education Plan."
+    },
+    {
+     "k": "cs",
+     "t": "Mapped cluster strategy has ended. A strategy update is an entry point to align with sector plan priorities."
+    },
+    {
+     "k": "aa",
+     "t": "No anticipatory action / preparedness plan mapped. See guidance on contingency planning with the MoE."
+    }
+   ]
+  },
+  {
+   "c": "Yemen",
+   "st": "Activated cluster",
+   "stc": "act",
+   "leg": true,
+   "legn": "",
+   "gpeca": "UNESCO",
+   "ecw": false,
+   "gpe": true,
+   "gpet": "2024 - 2028\nESP 2025 - 2030",
+   "gpem": "N/A",
+   "rewg": false,
+   "na": "2020 - 2025, context does not allow JENA, focus on SDR and MICS, EMIS + RNAs",
+   "esa": "ESA conducting within the ESP development",
+   "cs": "2020-2021",
+   "aa": "",
+   "aaY": false,
+   "nesp": "2024-2030",
+   "tep": "Transitional education sector plan 2019/20-2021/22. Yemen | Documents | Global Partnership for Education",
+   "ar": "",
+   "mtr": "2027",
+   "cm": "Refugee education issues are discussed in the Cluster meetings",
+   "r_cs": [
+    2020,
+    2021
+   ],
+   "r_nesp": [
+    2024,
+    2030
+   ],
+   "r_gpe": [
+    2024,
+    2028
+   ],
+   "docs": [
+    {
+     "g": "needs",
+     "t": "Joint Education Needs Assessment",
+     "u": "https://educationcluster.box.com/s/0qkae0wmk153hrbfnmgl29oejp05x5qb",
+     "n": ""
+    },
+    {
+     "g": "needs",
+     "t": "Other system reports",
+     "u": "https://www.globalpartnership.org/results/country-journeys/yemen-keeping-education-going-amid-conflict",
+     "n": ""
+    },
+    {
+     "g": "hum",
+     "t": "Education Cluster Strategy",
+     "u": "https://educationcluster.box.com/s/hro5nc4dcnz2pkrw9f1g1uqp9cba8gh4",
+     "n": "2020-2021"
+    },
+    {
+     "g": "hum",
+     "t": "HNRP",
+     "u": "https://reliefweb.int/report/yemen/yemen-humanitarian-needs-and-response-plan-2026-march-2026",
+     "n": ""
+    },
+    {
+     "g": "dev",
+     "t": "National Education Sector Plan",
+     "u": "https://core.unesco.org/en/project/727YEM1000?biennium=42&quarter=2024Q1",
+     "n": "2024-2030"
+    },
+    {
+     "g": "dev",
+     "t": "Transitional Education Plan",
+     "u": "https://www.globalpartnership.org/content/transitional-education-sector-plan-201920-202122-yemen",
+     "n": ""
+    }
+   ],
+   "ops": [
+    {
+     "k": "cs",
+     "t": "Mapped cluster strategy has ended. A strategy update is an entry point to align with sector plan priorities."
+    },
+    {
+     "k": "aa",
+     "t": "No anticipatory action / preparedness plan mapped. See guidance on contingency planning with the MoE."
+    }
+   ]
+  }
+ ]
+}
