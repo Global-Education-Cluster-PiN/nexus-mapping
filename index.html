@@ -33,7 +33,7 @@ h1{margin:0 0 12px;font-size:40px;line-height:1.1}
 .tabs{display:flex;gap:4px;background:#EEF2F8;padding:4px;border-radius:6px;flex-wrap:wrap}
 .tab{min-height:40px;padding:0 16px;border:0;border-radius:4px;font-weight:500;font-size:14px;cursor:pointer;background:transparent;color:#3F4A5A}
 .tab[aria-selected=true]{background:#fff;color:var(--blue);box-shadow:0 1px 3px rgba(0,0,0,.12)}
-.search{display:flex;align-items:center;gap:8px;flex:0 1 320px;min-width:200px;border:1px solid #C9D3E3;border-radius:4px;padding:0 12px;min-height:44px}
+.search{display:flex;align-items:center;gap:8px;flex:0 1 420px;min-width:220px;border:1px solid #C9D3E3;border-radius:4px;padding:0 12px;min-height:44px}
 .search input{border:0;outline:0;font:400 15px Roboto,sans-serif;flex:1;min-width:0}
 .chip{min-height:36px;padding:0 14px;border-radius:18px;font-size:14px;cursor:pointer;background:#fff;color:var(--ink);border:1px solid #C9D3E3}
 .chip[aria-pressed=true]{background:var(--blue);color:#fff;border-color:var(--blue)}
@@ -84,6 +84,23 @@ h3{margin:0 0 8px;font-size:12px;letter-spacing:.06em;text-transform:uppercase;c
 footer{margin-top:32px;padding:20px 0 40px;border-top:1px solid var(--line);display:flex;flex-wrap:wrap;gap:16px;justify-content:space-between;font-size:13px;color:var(--muted);line-height:1.5}
 .sr{position:absolute;left:-9999px}
 @media (max-width:640px){.wrap{padding:0 16px}h1{font-size:30px}.lbl{width:100%}}
+.legend-bar{background:#fff;border-radius:6px;padding:12px 16px;display:flex;flex-wrap:wrap;gap:10px 18px;align-items:center;font-size:13px;color:var(--muted);line-height:1.4}
+.legend-bar strong{color:var(--ink);font-weight:500}
+.legend-bar .it{display:inline-flex;align-items:center;gap:6px}
+[data-tip]{position:relative}
+[data-tip]:hover::after,[data-tip]:focus-visible::after{content:attr(data-tip);position:absolute;bottom:calc(100% + 6px);left:50%;transform:translateX(-50%);background:#1B2433;color:#fff;font:400 12px/1.35 Roboto,sans-serif;letter-spacing:0;padding:6px 8px;border-radius:4px;width:max-content;max-width:230px;z-index:30;pointer-events:none;text-align:left;white-space:normal}
+.plans{display:flex;flex-direction:column;gap:5px;width:100%}
+.plan{display:flex;align-items:center;gap:8px;font-size:12px}
+.plan .pl{width:58px;flex:none;color:var(--muted);font-weight:500}
+.yrs{display:flex;gap:2px;flex:1;min-width:0}
+.yrs i{flex:1;height:11px;border-radius:2px;background:#EEF2F8}
+.plan .pt{width:66px;flex:none;text-align:right;color:var(--ink);white-space:nowrap}
+.axis{display:flex;gap:8px;font-size:10px;color:#6B7486}.axis .pl,.axis .pt{width:58px;flex:none}.axis .pt{width:66px}
+.axis .yrs span{flex:1;text-align:center}.axis .now{color:#C4202B;font-weight:700}
+.match{font-size:12px;color:#3F4A5A;background:#FFF5CC;border-radius:3px;padding:4px 6px;line-height:1.4}
+.match b{background:#FFE27A;font-weight:500}
+.ppl{margin:0;padding:0;list-style:none;display:flex;flex-direction:column;gap:6px;font-size:13px;line-height:1.45}
+.ppl li{overflow-wrap:anywhere}
 </style>
 </head>
 <body>
@@ -108,13 +125,15 @@ footer{margin-top:32px;padding:20px 0 40px;border-top:1px solid var(--line);disp
   <section class="panel" aria-label="Filters">
     <div class="row between">
       <div class="tabs" role="tablist" aria-label="View" id="tabs"></div>
-      <label class="search"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#4A5568" stroke-width="2" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20 20l-4-4"/></svg><span class="sr">Search country</span><input id="q" type="search" placeholder="Search a country"></label>
+      <label class="search"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#4A5568" stroke-width="2" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20 20l-4-4"/></svg><span class="sr">Search all fields</span><input id="q" type="search" placeholder="Search anything: country, agency, plan, contact…"></label>
     </div>
     <div class="row"><span class="lbl">Status</span><span class="row" id="statuses"></span></div>
-    <div class="row"><span class="lbl">Has in place</span><span class="row" id="flags"></span><button class="link" id="reset" hidden>Clear filters</button></div>
+    <div class="row"><span class="lbl">Has in place</span><span class="row" id="flags"></span></div>
+    <div class="row"><span class="lbl">NESP</span><span class="row" id="nespF"></span></div>
+    <div class="row"><span class="lbl">Cluster strategy</span><span class="row" id="csF"></span><button class="link" id="reset" hidden>Clear filters</button></div>
   </section>
   <div class="layout">
-    <section class="main" aria-label="Results"><p class="count" id="count"></p><div id="view"></div></section>
+    <section class="main" aria-label="Results"><div class="legend-bar" id="legend"></div><p class="count" id="count"></p><div id="view"></div></section>
     <aside id="aside" aria-label="Country detail"></aside>
   </div>
   <footer>
@@ -128,32 +147,65 @@ const ST={act:'Activated cluster',plan:'Transition planned',halt:'Transition hal
 const GL={needs:'Needs analysis',hum:'Humanitarian plans',dev:'Development plans',rev:'Reviews'};
 const GC={needs:'#00A0DC',hum:'#004BB4',dev:'#5E8F14',rev:'#E67D00'};
 const GS={needs:'s-sec',hum:'s-act',dev:'s-plan',rev:'s-tr'};
-const FL=[['leg','LEG / ESWG','LEG'],['gpe','GPE compact','GPE'],['ecw','ECW CORE 2026','ECW'],['rewg','Refugee WG','RWG'],['aaY','AA / preparedness plan','AA']];
-const S={q:'',st:'all',fl:{},view:'grid',sel:null,dg:'all'};
-let D=[], UPDATED='';
+// [field, filter label, short tag, full meaning]
+const FL=[['leg','LEG / ESWG','LEG','Local Education Group / education sector working group in place'],
+  ['gpe','GPE compact','GPE','GPE partnership compact in place'],
+  ['ecw','ECW CORE 2026','ECW','New Education Cannot Wait (ECW) CORE investment in 2026'],
+  ['rewg','Refugee WG','RWG','Refugee education working group in place'],
+  ['aaY','AA / preparedness plan','AA','Anticipatory action / preparedness / response plan available']];
+const S={q:'',st:'all',fl:{},nesp:'all',cs:'all',view:'grid',sel:null,dg:'all'};
+const now=new Date(), YR=now.getFullYear(), TODAY=YR+now.getMonth()/12;
+let D=[];
 const $=id=>document.getElementById(id);
 const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const safeUrl=u=>/^https?:\/\//i.test(u||'')?esc(u):'#';
-const rt=r=>r?(r[0]===r[1]?String(r[0]):r[0]+'–'+r[1]):'n/a';
+const rt=r=>r?(r[0]===r[1]?String(r[0]):r[0]+'–'+r[1]):'not mapped';
 const Y0=2016,SPAN=15,pc=v=>(Math.max(0,Math.min(SPAN,v-Y0))/SPAN*100).toFixed(2)+'%';
 const pos=r=>`left:${pc(r[0])};width:${((Math.min(r[1]+1,Y0+SPAN)-Math.max(r[0],Y0))/SPAN*100).toFixed(2)}%`;
-const now=new Date(), TODAY=now.getFullYear()+now.getMonth()/12;
 
-function filtered(){const q=S.q.toLowerCase().trim();return D.filter(o=>(S.st==='all'||o.stc===S.st)&&FL.every(([k])=>!S.fl[k]||o[k])&&(!q||o.c.toLowerCase().includes(q)));}
+// plan status used by the NESP / cluster strategy filters
+const nespState=o=>{const r=o.r_nesp;if(!r||r[1]<YR)return 'end';return (r[0]!==r[1]&&r[1]<=YR+2)?'win':'cur';};
+const csState=o=>(o.r_cs&&o.r_cs[1]>=YR)?'cur':'end';
+
+// full-text search over every field
+const FIELDS=[['st','Status'],['legn','LEG'],['gpeca','GPE coordinating agency'],['gpet','GPE compact'],['gpem','Compact meeting'],['na','Needs assessment'],['esa','Sector analysis'],['cs','Cluster strategy'],['nesp','NESP'],['tep','Transitional plan'],['aa','AA / preparedness'],['ar','Annual review'],['mtr','Mid-term review'],['cm','Notes'],['cc','Cluster team'],['inee','INEE focal point']];
+function hay(o){if(!o._h){o._h=[o.c,ST[o.stc],...FIELDS.map(([k])=>o[k]||''),...o.docs.map(x=>x.t+' '+x.n),...FL.filter(([k])=>o[k]).map(f=>f[1]+' '+f[2]+' '+f[3]),...o.ops.map(p=>p.t)].join(' \n ').toLowerCase();}return o._h;}
+function matchNote(o,q){
+  if(!q||o.c.toLowerCase().includes(q))return '';
+  for(const [k,l] of FIELDS){const v=o[k]||'';const i=v.toLowerCase().indexOf(q);if(i>-1){const a=Math.max(0,i-35),b=Math.min(v.length,i+q.length+45);return `<span class="match">${esc(l)}: ${a?'…':''}${esc(v.slice(a,i))}<b>${esc(v.slice(i,i+q.length))}</b>${esc(v.slice(i+q.length,b))}${b<v.length?'…':''}</span>`;}}
+  const d=o.docs.find(x=>(x.t+' '+x.n).toLowerCase().includes(q));if(d)return `<span class="match">Document: ${esc(d.t)} ${esc(d.n)}</span>`;
+  return '<span class="match">Matched a tag or entry point</span>';
+}
+function filtered(){const q=S.q.toLowerCase().trim();return D.filter(o=>(S.st==='all'||o.stc===S.st)&&FL.every(([k])=>!S.fl[k]||o[k])&&(S.nesp==='all'||(S.nesp==='cur'?nespState(o)!=='end':nespState(o)===S.nesp))&&(S.cs==='all'||csState(o)===S.cs)&&(!q||hay(o).includes(q)));}
 function set(p){Object.assign(S,p);render();}
+
+// mini year strip on cards: 2020–2030
+const C0=2020,C1=2030;
+function strip(label,r,color,tip){
+  let cells='';for(let y=C0;y<=C1;y++){const on=r&&y>=r[0]&&y<=r[1];cells+=`<i style="${on?`background:${color};opacity:${y<YR?.45:1}`:''}${y===YR?';box-shadow:inset 0 -2px 0 #C4202B':''}"></i>`;}
+  return `<span class="plan" data-tip="${esc(tip+': '+rt(r)+(r&&r[0]<C0?' (starts before '+C0+')':'')+'. Faded = past years, full colour = current and future, red line = '+YR+'.')}"><span class="pl">${label}</span><span class="yrs">${cells}</span><span class="pt">${rt(r)}</span></span>`;
+}
+function axis(){let s='';for(let y=C0;y<=C1;y++)s+=`<span class="${y===YR?'now':''}">${(y===C0||y===C1||y===YR)?"'"+String(y).slice(2):''}</span>`;return `<span class="axis"><span class="pl"></span><span class="yrs">${s}</span><span class="pt"></span></span>`;}
+
+function chips(id,opts,key){$(id).innerHTML=opts.map(([v,l,n,tip])=>`<button class="chip" aria-pressed="${S[key]===v}" data-k="${key}" data-v="${v}"${tip?` data-tip="${esc(tip)}"`:''}>${l}${n!==undefined?` <small>${n}</small>`:''}</button>`).join('');}
 
 function render(){
   const list=filtered(), all=D.length, cnt=k=>D.filter(o=>o[k]).length;
   $('kpis').innerHTML=[[all,'Countries mapped','#004BB4'],[cnt('leg'),'With a LEG / sector working group','#00A0DC'],[cnt('gpe'),'With a GPE partnership compact','#87BE28'],[cnt('aaY'),'With an AA / preparedness plan','#E67D00'],[cnt('ecw'),'New ECW CORE investment 2026','#EB3741'],[D.reduce((a,o)=>a+o.docs.length,0),'Linked documents','#002F73']].map(([n,l,c])=>`<div class="kpi" style="border-top-color:${c}"><b>${n}</b><span>${l}</span></div>`).join('');
   $('tabs').innerHTML=[['grid','Countries'],['timeline','Planning timelines'],['docs','Document library']].map(([id,l])=>`<button class="tab" role="tab" aria-selected="${S.view===id}" data-view="${id}">${l}</button>`).join('');
   $('statuses').innerHTML=['all','act','plan','halt','sec','tr'].map(id=>{const n=id==='all'?all:D.filter(o=>o.stc===id).length;return n?`<button class="chip" aria-pressed="${S.st===id}" data-st="${id}">${id==='all'?'All':ST[id]} <small>${n}</small></button>`:'';}).join('');
-  $('flags').innerHTML=FL.map(([k,l])=>`<button class="chip flag" aria-pressed="${!!S.fl[k]}" data-fl="${k}">${S.fl[k]?'✓ ':''}${l}</button>`).join('');
-  $('reset').hidden=!(S.st!=='all'||S.q||FL.some(([k])=>S.fl[k]));
-  const v=$('view');
+  $('flags').innerHTML=FL.map(([k,l,,tip])=>`<button class="chip flag" aria-pressed="${!!S.fl[k]}" data-fl="${k}" data-tip="${esc(tip)}">${S.fl[k]?'✓ ':''}${l}</button>`).join('');
+  const nn=s=>D.filter(o=>s==='cur'?nespState(o)!=='end':nespState(o)===s).length;
+  chips('nespF',[['all','Any'],['cur','Current',nn('cur'),'NESP still running this year or later'],['win','Renewal window',nn('win'),'NESP ends within the next two years: the next plan is being prepared'],['end','Ended / not mapped',nn('end'),'No NESP running this year in the mapping']],'nesp');
+  chips('csF',[['all','Any'],['cur','Current',D.filter(o=>csState(o)==='cur').length,'Cluster strategy still running this year or later'],['end','Ended / not mapped',D.filter(o=>csState(o)==='end').length,'Strategy ended before this year or not mapped: update due']],'cs');
+  $('reset').hidden=!(S.st!=='all'||S.q||S.nesp!=='all'||S.cs!=='all'||FL.some(([k])=>S.fl[k]));
+  $('legend').hidden=S.view!=='grid';
+  $('legend').innerHTML=`<strong>Tags:</strong>${FL.map(([,,s,m])=>`<span class="it" data-tip="${esc(m)}"><span class="mk">${s}</span>${esc(m.replace(' in place','').replace(' available',''))}</span>`).join('')}<span class="it"><span class="mk off">AA</span>dashed and crossed out = not in place / not mapped</span><span class="it"><span class="yrs" style="width:44px;flex:none"><i style="background:#5E8F14;opacity:.45"></i><i style="background:#5E8F14"></i><i style="background:#5E8F14;box-shadow:inset 0 -2px 0 #C4202B"></i></span>year strips: faded = past, full = current/future, red line = ${YR}</span>`;
+  const q=S.q.toLowerCase().trim(), v=$('view');
   if(S.view==='grid'){
     $('count').textContent=`${list.length} of ${all} countries`;
     v.innerHTML=`<div class="grid">${list.map(o=>{const ops=o.ops.filter(p=>p.k==='nesp'||p.k==='gpe').map(p=>p.k==='nesp'?'NESP renewal window':'GPE compact meeting ahead').join(' · ');
-      return `<button class="card" aria-pressed="${S.sel===o.c}" data-sel="${esc(o.c)}"><span class="top"><span class="name">${esc(o.c)}</span><span class="sub">${o.docs.length} docs</span></span><span class="pill s-${o.stc}">${ST[o.stc]}</span><span class="marks">${FL.map(([k,,s])=>`<span class="mk${o[k]?'':' off'}">${s}</span>`).join('')}</span><span class="sub">NESP ${rt(o.r_nesp)} · Cluster strategy ${rt(o.r_cs)}</span>${ops?`<span class="op"><span class="dot"></span>${ops}</span>`:''}</button>`;}).join('')}</div>`;
+      return `<button class="card" aria-pressed="${S.sel===o.c}" data-sel="${esc(o.c)}"><span class="top"><span class="name">${esc(o.c)}</span><span class="sub">${o.docs.length} docs</span></span><span class="pill s-${o.stc}">${ST[o.stc]}</span><span class="marks">${FL.map(([k,,s,m])=>`<span class="mk${o[k]?'':' off'}" data-tip="${esc(s+': '+m+(o[k]?' ✓':' (not in place / not mapped)'))}">${s}</span>`).join('')}</span><span class="plans">${strip('NESP',o.r_nesp,'#5E8F14','National Education Sector Plan')}${strip('Strategy',o.r_cs,'#004BB4','Education cluster strategy')}${axis()}</span>${ops?`<span class="op"><span class="dot"></span>${ops}</span>`:''}${matchNote(o,q)}</button>`;}).join('')}</div>`;
   } else if(S.view==='timeline'){
     $('count').textContent=`${list.length} of ${all} countries`;
     let yrs='';for(let y=Y0;y<Y0+SPAN;y++)yrs+=`<span>'${String(y).slice(2)}</span>`;
@@ -168,21 +220,30 @@ function render(){
   renderAside();
 }
 
+// contacts: one person per line, emails become mailto links
+function people(t){
+  if(!t)return '';
+  const parts=t.split(/\n|;|(?<=\.(?:org|com|int|net|edu|gov|fr|ch|uk|io))\s+(?=[A-ZÀ-Ý])/).map(s=>s.trim()).filter(Boolean);
+  return `<ul class="ppl">${parts.map(p=>`<li>${esc(p).replace(/([A-Za-z0-9._%+-]+@[A-Za-z0-9.-]+\.[A-Za-z]{2,})/g,'<a href="mailto:$1">$1</a>')}</li>`).join('')}</ul>`;
+}
+
 function renderAside(){
   const a=$('aside'), o=D.find(x=>x.c===S.sel);
   if(!o){
     const grp=(k,t,d,c)=>{const it=D.filter(x=>x.ops.some(p=>p.k===k));return it.length?`<div class="grp"><strong style="display:flex;gap:8px;align-items:center"><span class="dot" style="background:${c}"></span>${t}</strong><span class="sub">${d}</span><div class="row">${it.map(x=>`<button class="cbtn" data-sel="${esc(x.c)}">${esc(x.c)}</button>`).join('')}</div></div>`:'';};
-    a.innerHTML=`<div class="eng"><div><h2>Where to engage in ${now.getFullYear()}–${now.getFullYear()+1}</h2><p class="sub" style="margin:6px 0 0">Planning moments drawn from the mapping. Select a country for its documents and entry points.</p></div>${grp('nesp','NESP renewal window open','Sector plan ends within two years: contribute EiE, preparedness and climate risk to the next plan.','#87BE28')}${grp('gpe','GPE compact update ahead','A compact update meeting is expected: prepare EiE inputs with the LEG.','#E67D00')}${grp('aa','No AA / preparedness plan mapped','Opportunity to support MoE contingency and anticipatory action planning.','#EB3741')}<p class="sub" style="font-size:12px;border-top:1px solid #E3E8F0;padding-top:12px;margin:0">Based on the GEC guidance <em>Practical steps towards bridging the Humanitarian Development Nexus</em> (2024): new sector plan development generally starts two years before the end of the ongoing NESP.</p></div>`;
+    a.innerHTML=`<div class="eng"><div><h2>Where to engage in ${YR}–${YR+1}</h2><p class="sub" style="margin:6px 0 0">Planning moments drawn from the mapping. Select a country for its documents, contacts and entry points.</p></div>${grp('nesp','NESP renewal window open','Sector plan ends within two years: contribute EiE, preparedness and climate risk to the next plan.','#87BE28')}${grp('gpe','GPE compact update ahead','A compact update meeting is expected: prepare EiE inputs with the LEG.','#E67D00')}${grp('aa','No AA / preparedness plan mapped','Opportunity to support MoE contingency and anticipatory action planning.','#EB3741')}<p class="sub" style="font-size:12px;border-top:1px solid #E3E8F0;padding-top:12px;margin:0">Based on the GEC guidance <em>Practical steps towards bridging the Humanitarian Development Nexus</em> (2024): new sector plan development generally starts two years before the end of the ongoing NESP.</p></div>`;
     return;
   }
   const facts=[['Local Education Group',o.leg?('Yes'+(o.legn?' · '+o.legn:'')):'Not mapped'],['GPE coordinating agency',o.gpeca||'n/a'],['GPE compact',o.gpe?(o.gpet||'Yes'):'No'],['Compact update meeting',o.gpem||'n/a'],['Refugee education WG',o.rewg?'Yes':'No'],['ECW CORE 2026',o.ecw?'Yes':'Not mapped'],['Cluster strategy',o.cs||'n/a'],['NESP',o.nesp||'n/a'],['Sector analysis (ESA)',o.esa||'n/a'],['Needs assessment',o.na||'n/a'],['AA / preparedness',o.aa||'Not mapped'],['Mid-term NESP review',o.mtr||'n/a']];
   const groups=['needs','hum','dev','rev'].map(k=>({k,d:o.docs.filter(x=>x.g===k)})).filter(g=>g.d.length);
+  const hasContacts=o.cc||o.inee;
   a.innerHTML=`<div class="dhead"><div><h2>${esc(o.c)}</h2><span>${esc(o.st)}</span></div><button class="close" data-close aria-label="Close country detail">✕</button></div><div class="dbody">
     <div><h3>Coordination</h3>${facts.map(([k,v])=>`<div class="fact"><span>${k}</span><span>${esc(v)}</span></div>`).join('')}</div>
+    <div class="plans">${strip('NESP',o.r_nesp,'#5E8F14','National Education Sector Plan')}${strip('Strategy',o.r_cs,'#004BB4','Education cluster strategy')}${o.r_gpe?strip('GPE',o.r_gpe,'#E67D00','GPE partnership compact'):''}${axis()}</div>
     ${o.ops.length?`<div class="ops"><h3>Nexus entry points now</h3>${o.ops.map(p=>`<p>${esc(p.t)}</p>`).join('')}</div>`:''}
+    ${hasContacts?`<div><h3>Education cluster team</h3>${people(o.cc)||'<p class="sub">Not mapped</p>'}<h3 style="margin-top:14px">INEE focal point(s)</h3>${people(o.inee)||'<p class="sub">Not mapped</p>'}</div>`:''}
     <div><h3>Documents</h3>${groups.map(g=>`<div style="margin-bottom:8px"><strong style="font-size:13px;font-weight:500;display:flex;gap:6px;align-items:center"><span style="width:10px;height:10px;border-radius:2px;background:${GC[g.k]}"></span>${GL[g.k]}</strong>${g.d.map(x=>`<a class="doc" href="${safeUrl(x.u)}" target="_blank" rel="noopener">${esc(x.t)}<span class="sub"> ${esc(x.n)}</span></a>`).join('')}</div>`).join('')||'<p class="sub">No documents linked yet.</p>'}</div>
     ${o.cm?`<div><h3>Latest notes</h3><p class="pre">${esc(o.cm)}</p></div>`:''}
-    ${o.cc?`<div><h3>Contacts</h3><p class="pre" style="font-size:13px">${esc(o.cc)}</p>${o.inee?`<p class="sub" style="margin:6px 0 0">INEE focal point: ${esc(o.inee)}</p>`:''}</div>`:''}
   </div>`;
 }
 
@@ -191,19 +252,21 @@ document.addEventListener('click',e=>{
   if(b.dataset.view)set({view:b.dataset.view});
   else if(b.dataset.st)set({st:b.dataset.st});
   else if(b.dataset.fl){const f={...S.fl};f[b.dataset.fl]=!f[b.dataset.fl];set({fl:f});}
+  else if(b.dataset.k)set({[b.dataset.k]:b.dataset.v});
   else if(b.dataset.dg)set({dg:b.dataset.dg});
   else if(b.dataset.sel!==undefined){set({sel:S.sel===b.dataset.sel?null:b.dataset.sel});if(window.innerWidth<1000)$('aside').scrollIntoView({behavior:'smooth'});}
   else if('close' in b.dataset)set({sel:null});
-  else if(b.id==='reset'){$('q').value='';set({st:'all',fl:{},q:''});}
+  else if(b.id==='reset'){$('q').value='';set({st:'all',fl:{},q:'',nesp:'all',cs:'all'});}
 });
 $('q').addEventListener('input',e=>set({q:e.target.value}));
 
 fetch('data.json',{cache:'no-store'}).then(r=>r.json()).then(j=>{
-  D=j.countries;UPDATED=j.updated;
-  const d=new Date(UPDATED+'T00:00:00');
+  D=j.countries;
+  const d=new Date(j.updated+'T00:00:00');
   $('meta').textContent='Data last changed: '+d.toLocaleDateString('en-GB',{day:'numeric',month:'long',year:'numeric'})+' · Checked weekly';
   render();
 }).catch(()=>{$('meta').textContent='Could not load the data.';});
+
 </script>
 </body>
 </html>
