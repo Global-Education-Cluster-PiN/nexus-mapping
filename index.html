@@ -47,7 +47,7 @@ aside{flex:1 1 360px;min-width:0;background:#fff;border-radius:6px;overflow:hidd
 .grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:12px}
 .card{text-align:left;background:#fff;border:1px solid var(--line);border-radius:6px;padding:16px;cursor:pointer;display:flex;flex-direction:column;gap:10px;color:var(--ink);font-size:14px}
 .card:hover{border-color:var(--blue);box-shadow:0 4px 16px rgba(0,75,180,.12)}
-.card[aria-pressed=true]{border-color:var(--blue);box-shadow:0 0 0 2px var(--blue)}
+.card[aria-pressed=true],.card[data-on=true]{border-color:var(--blue);box-shadow:0 0 0 2px var(--blue)}
 .card .top{display:flex;justify-content:space-between;gap:8px}.card .name{font-size:18px;font-weight:700;color:var(--navy)}
 .pill{font-size:12px;font-weight:500;padding:3px 8px;border-radius:3px;align-self:flex-start}
 .s-act{background:#E3ECF9;color:#003C91}.s-plan{background:#EAF4DA;color:#3D6410}.s-halt{background:#ECEEF2;color:#3F4A5A}.s-sec{background:#DDF2FB;color:#00617F}.s-tr{background:#FCEBD6;color:#8A4A00}
@@ -101,6 +101,14 @@ footer{margin-top:32px;padding:20px 0 40px;border-top:1px solid var(--line);disp
 .match b{background:#FFE27A;font-weight:500}
 .ppl{margin:0;padding:0;list-style:none;display:flex;flex-direction:column;gap:6px;font-size:13px;line-height:1.45}
 .ppl li{overflow-wrap:anywhere}
+[hidden]{display:none!important}
+div.card{cursor:pointer}
+.cname{border:0;background:none;padding:0;font:700 18px Roboto,sans-serif;color:var(--navy);cursor:pointer;text-align:left}
+.cname:hover{text-decoration:underline}
+.cpeople{border-top:1px solid #EEF2F8;padding-top:8px;display:flex;flex-direction:column;gap:3px;font-size:12px;line-height:1.4;color:#3F4A5A}
+.cpeople .h{font-size:11px;font-weight:500;letter-spacing:.05em;text-transform:uppercase;color:var(--muted)}
+.cpeople a,.pre a,.fact a,.ppl a{overflow-wrap:anywhere}
+.ctab td{font-size:13px;line-height:1.5}
 </style>
 </head>
 <body>
@@ -192,7 +200,7 @@ function chips(id,opts,key){$(id).innerHTML=opts.map(([v,l,n,tip])=>`<button cla
 function render(){
   const list=filtered(), all=D.length, cnt=k=>D.filter(o=>o[k]).length;
   $('kpis').innerHTML=[[all,'Countries mapped','#004BB4'],[cnt('leg'),'With a LEG / sector working group','#00A0DC'],[cnt('gpe'),'With a GPE partnership compact','#87BE28'],[cnt('aaY'),'With an AA / preparedness plan','#E67D00'],[cnt('ecw'),'New ECW CORE investment 2026','#EB3741'],[D.reduce((a,o)=>a+o.docs.length,0),'Linked documents','#002F73']].map(([n,l,c])=>`<div class="kpi" style="border-top-color:${c}"><b>${n}</b><span>${l}</span></div>`).join('');
-  $('tabs').innerHTML=[['grid','Countries'],['timeline','Planning timelines'],['docs','Document library']].map(([id,l])=>`<button class="tab" role="tab" aria-selected="${S.view===id}" data-view="${id}">${l}</button>`).join('');
+  $('tabs').innerHTML=[['grid','Countries'],['timeline','Planning timelines'],['docs','Document library'],['contacts','Contacts']].map(([id,l])=>`<button class="tab" role="tab" aria-selected="${S.view===id}" data-view="${id}">${l}</button>`).join('');
   $('statuses').innerHTML=['all','act','plan','halt','sec','tr'].map(id=>{const n=id==='all'?all:D.filter(o=>o.stc===id).length;return n?`<button class="chip" aria-pressed="${S.st===id}" data-st="${id}">${id==='all'?'All':ST[id]} <small>${n}</small></button>`:'';}).join('');
   $('flags').innerHTML=FL.map(([k,l,,tip])=>`<button class="chip flag" aria-pressed="${!!S.fl[k]}" data-fl="${k}" data-tip="${esc(tip)}">${S.fl[k]?'✓ ':''}${l}</button>`).join('');
   const nn=s=>D.filter(o=>s==='cur'?nespState(o)!=='end':nespState(o)===s).length;
@@ -205,26 +213,34 @@ function render(){
   if(S.view==='grid'){
     $('count').textContent=`${list.length} of ${all} countries`;
     v.innerHTML=`<div class="grid">${list.map(o=>{const ops=o.ops.filter(p=>p.k==='nesp'||p.k==='gpe').map(p=>p.k==='nesp'?'NESP renewal window':'GPE compact meeting ahead').join(' · ');
-      return `<button class="card" aria-pressed="${S.sel===o.c}" data-sel="${esc(o.c)}"><span class="top"><span class="name">${esc(o.c)}</span><span class="sub">${o.docs.length} docs</span></span><span class="pill s-${o.stc}">${ST[o.stc]}</span><span class="marks">${FL.map(([k,,s,m])=>`<span class="mk${o[k]?'':' off'}" data-tip="${esc(s+': '+m+(o[k]?' ✓':' (not in place / not mapped)'))}">${s}</span>`).join('')}</span><span class="plans">${strip('NESP',o.r_nesp,'#5E8F14','National Education Sector Plan')}${strip('Strategy',o.r_cs,'#004BB4','Education cluster strategy')}${axis()}</span>${ops?`<span class="op"><span class="dot"></span>${ops}</span>`:''}${matchNote(o,q)}</button>`;}).join('')}</div>`;
+      const pc=splitPeople(o.cc), pi=splitPeople(o.inee);
+      const cp=(pc.length||pi.length)?`<div class="cpeople">${pc.length?`<span class="h">Cluster team</span>${pc.map(x=>`<span>${linkify(x)}</span>`).join('')}`:''}${pi.length?`<span class="h" style="margin-top:4px">INEE focal point(s)</span>${pi.map(x=>`<span>${linkify(x)}</span>`).join('')}`:''}</div>`:'';
+      return `<div class="card" data-on="${S.sel===o.c}" data-open="${esc(o.c)}"><span class="top"><button class="cname" data-sel="${esc(o.c)}" aria-label="Open ${esc(o.c)} details">${esc(o.c)}</button><span class="sub">${o.docs.length} docs</span></span><span class="pill s-${o.stc}">${ST[o.stc]}</span><span class="marks">${FL.map(([k,,s,m])=>`<span class="mk${o[k]?'':' off'}" data-tip="${esc(s+': '+m+(o[k]?' ✓':' (not in place / not mapped)'))}">${s}</span>`).join('')}</span><span class="plans">${strip('NESP',o.r_nesp,'#5E8F14','National Education Sector Plan')}${strip('Strategy',o.r_cs,'#004BB4','Education cluster strategy')}${axis()}</span>${ops?`<span class="op"><span class="dot"></span>${ops}</span>`:''}${cp}${matchNote(o,q)}</div>`;}).join('')}</div>`;
   } else if(S.view==='timeline'){
     $('count').textContent=`${list.length} of ${all} countries`;
     let yrs='';for(let y=Y0;y<Y0+SPAN;y++)yrs+=`<span>'${String(y).slice(2)}</span>`;
     v.innerHTML=`<div class="box"><div style="min-width:720px"><div class="legend"><span><i style="background:#004BB4"></i>Cluster strategy</span><span><i style="background:#5E8F14"></i>NESP</span><span><i style="background:#E67D00"></i>GPE partnership compact</span><span><i style="background:#EAF4DA;border:1px dashed #87BE28;height:10px"></i>NESP renewal window (≈2 yrs before end)</span><span><i style="background:#EB3741;width:2px;height:14px"></i>Today</span></div><div class="years">${yrs}</div>${list.map(o=>{const n=o.r_nesp,win=n&&n[0]!==n[1]?[n[1]-1,n[1]]:null;
       return `<div class="tl"><button data-sel="${esc(o.c)}">${esc(o.c)}</button><div class="track">${win?`<div class="win" style="${pos(win)}"></div>`:''}${o.r_cs?`<div class="bar" title="Cluster strategy ${rt(o.r_cs)}" style="top:8px;background:#004BB4;${pos(o.r_cs)}"></div>`:''}${n?`<div class="bar" title="NESP ${rt(n)}" style="top:17px;background:#5E8F14;${pos(n)}"></div>`:''}${o.r_gpe?`<div class="bar" title="GPE compact ${rt(o.r_gpe)}" style="top:26px;background:#E67D00;${pos(o.r_gpe)}"></div>`:''}<div class="today" style="left:${pc(TODAY)}"></div></div></div>`;}).join('')}</div></div>`;
+  } else if(S.view==='contacts'){
+    $('count').textContent=`${list.length} of ${all} countries · click an email address to write to it`;
+    v.innerHTML=`<div class="box" style="padding:0"><table class="ctab"><thead><tr><th scope="col" style="width:18%">Country</th><th scope="col" style="width:52%">Education cluster team</th><th scope="col" style="width:30%">INEE focal point(s)</th></tr></thead><tbody>${list.map(o=>`<tr><th scope="row"><button class="cname" style="font-size:14px" data-sel="${esc(o.c)}">${esc(o.c)}</button></th><td>${people(o.cc)||'<span class="sub">Not mapped</span>'}</td><td>${people(o.inee)||'<span class="sub">Not mapped</span>'}</td></tr>`).join('')}</tbody></table></div>`;
   } else {
     const docs=[];list.forEach(o=>o.docs.forEach(x=>docs.push({c:o.c,...x})));
     const rows=docs.filter(x=>S.dg==='all'||x.g===S.dg);
     $('count').textContent=`${rows.length} documents across ${list.length} countries`;
-    v.innerHTML=`<div class="row">${['all','needs','hum','dev','rev'].map(k=>`<button class="chip" aria-pressed="${S.dg===k}" data-dg="${k}">${k==='all'?'All documents':GL[k]} <small>${k==='all'?docs.length:docs.filter(x=>x.g===k).length}</small></button>`).join('')}</div><div class="box" style="padding:0"><table><thead><tr><th scope="col" style="width:18%">Country</th><th scope="col" style="width:34%">Document</th><th scope="col" style="width:22%">Category</th><th scope="col" style="width:26%">Period / note</th></tr></thead><tbody>${rows.map(x=>`<tr><th scope="row" style="font-weight:500;color:#002F73">${esc(x.c)}</th><td><a href="${safeUrl(x.u)}" target="_blank" rel="noopener" style="font-weight:500">${esc(x.t)}</a></td><td><span class="pill ${GS[x.g]}">${GL[x.g]}</span></td><td class="sub">${esc(x.n)}</td></tr>`).join('')}</tbody></table></div>`;
+    v.innerHTML=`<div class="row">${['all','needs','hum','dev','rev'].map(k=>`<button class="chip" aria-pressed="${S.dg===k}" data-dg="${k}">${k==='all'?'All documents':GL[k]} <small>${k==='all'?docs.length:docs.filter(x=>x.g===k).length}</small></button>`).join('')}</div><div class="box" style="padding:0"><table><thead><tr><th scope="col" style="width:18%">Country</th><th scope="col" style="width:34%">Document</th><th scope="col" style="width:22%">Category</th><th scope="col" style="width:26%">Period / note</th></tr></thead><tbody>${rows.map(x=>`<tr><th scope="row" style="font-weight:500;color:#002F73">${esc(x.c)}</th><td><a href="${safeUrl(x.u)}" target="_blank" rel="noopener" style="font-weight:500">${esc(x.t)}</a></td><td><span class="pill ${GS[x.g]}">${GL[x.g]}</span></td><td class="sub">${linkify(x.n)}</td></tr>`).join('')}</tbody></table></div>`;
   }
   renderAside();
 }
 
+// make web links and email addresses clickable in any text
+const LINK=/(https?:\/\/[^\s<]+)|([A-Za-z0-9._%+-]+@[A-Za-z0-9.-]+\.[A-Za-z]{2,})/g;
+function linkify(s){return esc(s).replace(LINK,(m,u,e)=>{if(u){const t=u.match(/[.,;)]+$/);const tail=t?t[0]:'';const url=tail?u.slice(0,-tail.length):u;return `<a href="${url}" target="_blank" rel="noopener">${url}</a>${tail}`;}return `<a href="mailto:${e}">${e}</a>`;});}
+const splitPeople=t=>!t?[]:t.split(/\n|;|(?<=\.(?:org|com|int|net|edu|gov|fr|ch|uk|io))\s+(?=[A-ZÀ-Ý])/).map(s=>s.trim()).filter(Boolean);
 // contacts: one person per line, emails become mailto links
 function people(t){
   if(!t)return '';
-  const parts=t.split(/\n|;|(?<=\.(?:org|com|int|net|edu|gov|fr|ch|uk|io))\s+(?=[A-ZÀ-Ý])/).map(s=>s.trim()).filter(Boolean);
-  return `<ul class="ppl">${parts.map(p=>`<li>${esc(p).replace(/([A-Za-z0-9._%+-]+@[A-Za-z0-9.-]+\.[A-Za-z]{2,})/g,'<a href="mailto:$1">$1</a>')}</li>`).join('')}</ul>`;
+  return `<ul class="ppl">${splitPeople(t).map(p=>`<li>${linkify(p)}</li>`).join('')}</ul>`;
 }
 
 function renderAside(){
@@ -238,17 +254,19 @@ function renderAside(){
   const groups=['needs','hum','dev','rev'].map(k=>({k,d:o.docs.filter(x=>x.g===k)})).filter(g=>g.d.length);
   const hasContacts=o.cc||o.inee;
   a.innerHTML=`<div class="dhead"><div><h2>${esc(o.c)}</h2><span>${esc(o.st)}</span></div><button class="close" data-close aria-label="Close country detail">✕</button></div><div class="dbody">
-    <div><h3>Coordination</h3>${facts.map(([k,v])=>`<div class="fact"><span>${k}</span><span>${esc(v)}</span></div>`).join('')}</div>
+    <div><h3>Coordination</h3>${facts.map(([k,v])=>`<div class="fact"><span>${k}</span><span>${linkify(v)}</span></div>`).join('')}</div>
     <div class="plans">${strip('NESP',o.r_nesp,'#5E8F14','National Education Sector Plan')}${strip('Strategy',o.r_cs,'#004BB4','Education cluster strategy')}${o.r_gpe?strip('GPE',o.r_gpe,'#E67D00','GPE partnership compact'):''}${axis()}</div>
     ${o.ops.length?`<div class="ops"><h3>Nexus entry points now</h3>${o.ops.map(p=>`<p>${esc(p.t)}</p>`).join('')}</div>`:''}
     ${hasContacts?`<div><h3>Education cluster team</h3>${people(o.cc)||'<p class="sub">Not mapped</p>'}<h3 style="margin-top:14px">INEE focal point(s)</h3>${people(o.inee)||'<p class="sub">Not mapped</p>'}</div>`:''}
     <div><h3>Documents</h3>${groups.map(g=>`<div style="margin-bottom:8px"><strong style="font-size:13px;font-weight:500;display:flex;gap:6px;align-items:center"><span style="width:10px;height:10px;border-radius:2px;background:${GC[g.k]}"></span>${GL[g.k]}</strong>${g.d.map(x=>`<a class="doc" href="${safeUrl(x.u)}" target="_blank" rel="noopener">${esc(x.t)}<span class="sub"> ${esc(x.n)}</span></a>`).join('')}</div>`).join('')||'<p class="sub">No documents linked yet.</p>'}</div>
-    ${o.cm?`<div><h3>Latest notes</h3><p class="pre">${esc(o.cm)}</p></div>`:''}
+    ${o.cm?`<div><h3>Latest notes</h3><p class="pre">${linkify(o.cm)}</p></div>`:''}
   </div>`;
 }
 
 document.addEventListener('click',e=>{
-  const b=e.target.closest('button');if(!b)return;
+  if(e.target.closest('a'))return;
+  let b=e.target.closest('button');
+  if(!b){const c=e.target.closest('[data-open]');if(c){const n=c.dataset.open;set({sel:S.sel===n?null:n});if(window.innerWidth<1000)$('aside').scrollIntoView({behavior:'smooth'});}return;}
   if(b.dataset.view)set({view:b.dataset.view});
   else if(b.dataset.st)set({st:b.dataset.st});
   else if(b.dataset.fl){const f={...S.fl};f[b.dataset.fl]=!f[b.dataset.fl];set({fl:f});}
