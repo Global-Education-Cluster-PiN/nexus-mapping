@@ -24,7 +24,7 @@ jobs:
       - name: Download the Excel from Box and rebuild data.json
         env:
           BOX_URL: ${{ secrets.BOX_URL }}
-          INCLUDE_CONTACTS: "no"   # change to "yes" to show cluster contacts on the public page
+          INCLUDE_CONTACTS: "yes"  # "no" hides cluster team and INEE contacts on the public page
         run: python scripts/build_data.py
 
       - name: Save the update (only if the mapping changed)
