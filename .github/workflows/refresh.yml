@@ -2,7 +2,7 @@ name: Weekly refresh from Box
 
 on:
   schedule:
-      - cron: "37 11 * * *"  # every day 11:37 UTC (12:37 Geneva time in winter)
+          - cron: "37 11 * * 1"  # every Monday 11:37 UTC (12:37 Geneva time in winter)
   workflow_dispatch:        # adds a "Run workflow" button in the Actions tab
 
 permissions:
